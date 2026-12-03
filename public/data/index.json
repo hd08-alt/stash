@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T02:17:31.538Z",
+ "generatedAt": "2026-12-03T07:09:39.431Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,7 +20,7 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 4
+   "added": 2
   },
   {
    "name": "Aeon",
@@ -32,13 +32,13 @@
    "name": "Psyche",
    "site": "https://psyche.co",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Austin Kleon",
    "site": "https://austinkleon.com",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "name": "Open Culture",
@@ -50,13 +50,13 @@
    "name": "The Public Domain Review",
    "site": "https://publicdomainreview.org",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 10
+   "added": 6
   },
   {
    "name": "Farnam Street",
@@ -66,6 +66,275 @@
   }
  ],
  "articles": [
+  {
+   "id": "0b16912e768c",
+   "title": "Can Physics Help You Avoid Getting Sick From Long Holiday Shopping Lines?",
+   "link": "https://nautil.us/can-physics-help-you-avoid-getting-sick-from-long-holiday-shopping-lines-1287290/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-02T22:00:00.000Z",
+   "fetched": "2026-12-03T07:09:36.229Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Just when you thought standing in lines couldn’t get worse The post Can Physics Help You Avoid Getting Sick From Long Holiday Shopping Lines? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_1771083008.jpg?w=564",
+   "words": 475,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "403b8e5d5bfb",
+   "title": "How Made-Up Words Help Us Understand Each Other",
+   "link": "https://nautil.us/how-made-up-words-help-us-understand-each-other-1287287/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-02T21:00:00.000Z",
+   "fetched": "2026-12-03T07:09:36.738Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "The power of a guitar cloud or a MacGuffin The post How Made-Up Words Help Us Understand Each Other appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2159969431.jpg?w=564",
+   "words": 647,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "ae5b519fc527",
+   "title": "Why I keep an open dictionary on my desk",
+   "link": "https://austinkleon.com/2026/12/02/why-i-keep-an-open-dictionary-on-my-desk/",
+   "feed": "Austin Kleon",
+   "author": "Austin Kleon",
+   "published": "2026-12-02T20:15:42.000Z",
+   "fetched": "2026-12-03T07:09:31.924Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "The magic of looking up words on paper.",
+   "image": "http://austinkleon.com/wp-content/uploads/2026/12/image-4.png",
+   "words": 34,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "7430c62190ea",
+   "title": "Ancient Scorpion Fossil is the Oldest Yet Found in North America",
+   "link": "https://nautil.us/ancient-scorpion-fossil-is-the-oldest-yet-found-in-north-america-1287284/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-02T20:00:00.000Z",
+   "fetched": "2026-12-03T07:09:37.285Z",
+   "category": "History",
+   "tags": [
+    "Nature"
+   ],
+   "excerpt": "And gives a glimpse of life on Alabama mudflats 315 million years ago The post Ancient Scorpion Fossil is the Oldest Yet Found in North America appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/scorpion-artwork-courtesy-G-Conway-Flinders-scaled-1.jpg?w=564",
+   "words": 390,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "df11769e2dbc",
+   "title": "The 2026 Kleon Studios Gift Guide",
+   "link": "https://austinkleon.com/2026/12/02/the-2026-kleon-studios-gift-guide/",
+   "feed": "Austin Kleon",
+   "author": "Austin Kleon",
+   "published": "2026-12-02T19:43:51.000Z",
+   "fetched": "2026-12-03T07:09:32.527Z",
+   "category": "Creativity",
+   "tags": [],
+   "excerpt": "I made a list of 10 ideas for holiday gifts or treats for yourself.",
+   "image": "http://austinkleon.com/wp-content/uploads/2026/12/image-3.png",
+   "words": 31,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "9edb70ae87cf",
+   "title": "Typewriter interview with John Hendrix",
+   "link": "https://austinkleon.com/2026/12/02/typewriter-interview-with-john-hendrix/",
+   "feed": "Austin Kleon",
+   "author": "Austin Kleon",
+   "published": "2026-12-02T19:42:22.000Z",
+   "fetched": "2026-12-03T07:09:33.119Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "My latest typewriter interview is with illustrator and author John Hendrix.",
+   "image": "http://austinkleon.com/wp-content/uploads/2026/12/image-2.png",
+   "words": 30,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "bc87481fec0b",
+   "title": "Hell, I got lots of friends",
+   "link": "https://austinkleon.com/2026/12/02/hell-i-got-lots-of-friends/",
+   "feed": "Austin Kleon",
+   "author": "Austin Kleon",
+   "published": "2026-12-02T19:40:56.000Z",
+   "fetched": "2026-12-03T07:09:33.644Z",
+   "category": "Living Well",
+   "tags": [],
+   "excerpt": "In my letter “Happy Friendsgiving,” I wrote: One time I was on a bike ride with a friend and I kept running into people I knew. “How many friends do you have?” my friend joked. “Not enough,” I replied, with total seriousness. I was up at 3 a.m. a few months…",
+   "image": "http://austinkleon.com/wp-content/uploads/2026/12/image-1.png",
+   "words": 133,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "b96a24ea8c6a",
+   "title": "The Engineering Marvels of the Perfectly Imperfect Eggshell",
+   "link": "https://nautil.us/the-engineering-marvels-of-the-perfectly-imperfect-eggshell-1287281/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-02T19:00:00.000Z",
+   "fetched": "2026-12-03T07:09:37.856Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "They’ve been honed by hundreds of millions of years of evolution The post The Engineering Marvels of the Perfectly Imperfect Eggshell appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/egg_squish.png?w=564",
+   "words": 513,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "23316d6da5c4",
+   "title": "The U.S.‑China Moon Race Has Reached a Critical Stage, as Beijing Prepares to Test Its New Rocket and “Lunar Ship”",
+   "link": "https://nautil.us/the-u-s-china-moon-race-has-reached-a-critical-stage-as-beijing-prepares-to-test-its-new-rocket-and-lunar-ship-1287275/",
+   "feed": "Nautilus",
+   "author": "Christopher Newman",
+   "published": "2026-12-02T18:00:00.000Z",
+   "fetched": "2026-12-03T07:09:38.395Z",
+   "category": "Creativity",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "The space race, part II The post The U.S.‑China Moon Race Has Reached a Critical Stage, as Beijing Prepares to Test Its New Rocket and “Lunar Ship” appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/file-20261124-62-pc03f9.avif?w=564",
+   "words": 1096,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "6daf50a42e04",
+   "title": "Photographer Captures Dramatic Shots of a Caribou Carrying a Dead Rival in Its Antlers",
+   "link": "https://nautil.us/photographer-captures-dramatic-shots-of-a-caribou-carrying-a-dead-rival-in-its-antlers-1287270/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-02T13:00:00.000Z",
+   "fetched": "2026-12-03T07:09:38.903Z",
+   "category": "Art & Design",
+   "tags": [
+    "Nature"
+   ],
+   "excerpt": "During mating season in the Yukon mountains in Canada, caribou deer will challenge rivals by locking antlers with them to try and establish dominance—a ritual that’s produced an astonishing series of images and videos by photographer Peter Mather. As…",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-head.jpg?w=564",
+   "words": 411,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "64e4c2d1823a",
+   "title": "Gold man",
+   "link": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
+   "feed": "Aeon",
+   "author": "Aeon Video",
+   "published": "2026-12-02T11:01:00.000Z",
+   "fetched": "2026-12-03T07:09:29.746Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status- by Aeon VideoWatch on Aeon",
+   "image": "https://images.aeonmedia.co/images/aea48030-ae01-49ab-a0a1-6852b2fe1911/gold-man-landscape-v1.jpg?width=1200&quality=75&format=jpeg",
+   "words": 210,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "bf6be6d87027",
+   "title": "The ‘tiny awesome things’ journal",
+   "link": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
+   "feed": "Psyche",
+   "author": "Psyche Video",
+   "published": "2026-12-02T11:01:00.000Z",
+   "fetched": "2026-12-03T07:09:30.476Z",
+   "category": "Creativity",
+   "tags": [],
+   "excerpt": "A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it- Video by Doctor Ali MattuWatch on Psyche",
+   "image": "https://images.aeonmedia.co/images/d60eef59-f2f2-4914-ab18-640de840f855/making-a-tiny-awesome-things-journal-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+   "words": 180,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "8cdaf178e50d",
+   "title": "In praise of online gossip",
+   "link": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
+   "feed": "Psyche",
+   "author": "Anandi Mishra",
+   "published": "2026-12-02T11:00:00.000Z",
+   "fetched": "2026-12-03T07:09:31.089Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "I used to judge online gossip. Then a move abroad showed me how celebrity rumours and literary scandals can ease stress- by Anandi MishraRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/814eca32-5e04-4cc0-be6e-42dc9cf1c514/sz-this-gettyimages-2255807396.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
+   "words": 389,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "9a963241a1b2",
+   "title": "You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
+   "link": "https://www.openculture.com/2026/12/you-cant-see-everything.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-02T10:00:37.000Z",
+   "fetched": "2026-12-03T07:09:34.621Z",
+   "category": "Music & Film",
+   "tags": [
+    "Books & Writing"
+   ],
+   "excerpt": "In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Elizabeth Holmes, the founder and public…",
+   "image": "https://i.ytimg.com/vi/0yHz9pnYRmw/maxresdefault.jpg",
+   "words": 564,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "f935a06fc738",
+   "title": "Father Writes a Brilliant Letter About Censorship After Son Brings Home Permission Slip to Read Fahrenheit 451",
+   "link": "https://www.openculture.com/2026/12/father-letter-censorship-fahrenheit-451-permission-slip.html",
+   "feed": "Open Culture",
+   "author": "OC",
+   "published": "2026-12-02T09:01:02.000Z",
+   "fetched": "2026-12-03T07:09:35.048Z",
+   "category": "Books & Writing",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "How does censorship come about in advanced, ostensibly democratic societies? In some cases, through institutions colluding in ways that go unnoticed by the general public. As Noam Chomsky argued for decades, state agencies often collude with the press to…",
+   "image": "https://cdn8.openculture.com/2026/12/01234308/bradbury-censorship-letter.png",
+   "words": 676,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "3dc540d19bb4",
+   "title": "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity",
+   "link": "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-02T04:11:30.000Z",
+   "fetched": "2026-12-03T07:09:28.571Z",
+   "category": "Creativity",
+   "tags": [
+    "Philosophy",
+    "Living Well"
+   ],
+   "excerpt": "\"Here lies the paradox of solitude. Look long and hard enough at yourself in isolation and suddenly you will see the rest of humanity staring back.\"",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2021/10/theartofsolitude_batchelor.jpg?fit=320%2C496&amp;ssl=1",
+   "words": 1447,
+   "minutes": 6,
+   "fullText": true
+  },
   {
    "id": "e0365cd55659",
    "title": "How Big-Game Fishing Changed Across the Millenia",
@@ -98,6 +367,24 @@
    "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Media_Option2.png?w=564",
    "words": 398,
    "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "cb4b6a0d64f2",
+   "title": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
+   "link": "https://www.themarginalian.org/2026/12/01/traversal-blue/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-01T21:31:57.000Z",
+   "fetched": "2026-12-03T07:09:29.023Z",
+   "category": "Science",
+   "tags": [
+    "Art & Design"
+   ],
+   "excerpt": "This essay is adapted from Traversal. We look at a thing — a bird, a ball, a planet — and perceive it to be a certain color. But what we are really seeing is the color that does not inhere in it—the portion of the spectrum it shirks, the wavelength of light…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/11/traversal_cover.jpg?resize=680%2C1027&amp;ssl=1",
+   "words": 1072,
+   "minutes": 5,
    "fullText": true
   },
   {
@@ -8240,175 +8527,6 @@
    "image": "https://cdn8.openculture.com/2017/07/04214343/FDC-Willard.jpg",
    "words": 423,
    "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "889dc0ec4733",
-   "title": "Nineteen Truths and One Beguiling Lie about Life from 20 Years of The Marginalian",
-   "link": "https://www.themarginalian.org/2026/10/18/refiguring/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-18T19:11:38.000Z",
-   "fetched": "2026-10-19T06:53:43.314Z",
-   "category": "Books & Writing",
-   "tags": [],
-   "excerpt": "It is an odd thing, looking back on your life, trying to recognize in the mirror of memory the people you used to be, finding them strangers: the person who kissed your first kiss, the person who drank your last drink, the person who had your best idea, the…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/refiguring_all.jpg?resize=680%2C634&amp;ssl=1",
-   "words": 615,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "ab957190233b",
-   "title": "How to Unself in Order to Be Who You Really Are",
-   "link": "https://www.themarginalian.org/2026/10/18/iris-murdoch-unselfing/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-18T19:10:36.000Z",
-   "fetched": "2026-10-19T06:53:43.768Z",
-   "category": "Philosophy",
-   "tags": [
-    "Art & Design",
-    "Mind & Psychology"
-   ],
-   "excerpt": "\"The self, the place where we live, is a place of illusion. Goodness is connected with the attempt to see the unself... to pierce the veil of selfish consciousness and join the world as it really is.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/10/murdoch_sovereigntyofgood.jpg?fit=320%2C488&amp;ssl=1",
-   "words": 1351,
-   "minutes": 6,
-   "fullText": true
-  },
-  {
-   "id": "698925d4c1ee",
-   "title": "Early Humans in America Endured Climate Chaos",
-   "link": "https://nautil.us/early-humans-in-america-endured-climate-chaos-1285885/",
-   "feed": "Nautilus",
-   "author": "Sally Christine Reynolds",
-   "published": "2026-10-18T14:00:00.000Z",
-   "fetched": "2026-10-19T06:53:46.751Z",
-   "category": "Nature",
-   "tags": [],
-   "excerpt": "Footprints found at White Sands, New Mexico, were dated to the height of the last ice age The post Early Humans in America Endured Climate Chaos appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/file-20260929-60-k8ytbv.avif?w=564",
-   "words": 984,
-   "minutes": 4,
-   "fullText": true
-  },
-  {
-   "id": "a1ef548cb182",
-   "title": "Americans Who Go to Church and Trust Science Are Also More Likely to Believe in Ghosts and Curses",
-   "link": "https://nautil.us/americans-who-go-to-church-and-trust-science-are-also-more-likely-to-believe-in-ghosts-and-curses-1285880/",
-   "feed": "Nautilus",
-   "author": "Ruiqian Li",
-   "published": "2026-10-18T12:00:00.000Z",
-   "fetched": "2026-10-19T06:53:47.315Z",
-   "category": "Science",
-   "tags": [
-    "Society & Culture"
-   ],
-   "excerpt": "The church of the supernatural The post Americans Who Go to Church and Trust Science Are Also More Likely to Believe in Ghosts and Curses appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/AdobeStock_178407958.jpeg?w=564",
-   "words": 747,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "0c2d20675593",
-   "title": "Celebrating 20 Years of The Marginalian and the Search for Meaning: Free Livestream This Friday",
-   "link": "https://www.themarginalian.org/2026/10/18/20/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-18T04:33:37.000Z",
-   "fetched": "2026-10-18T06:44:52.513Z",
-   "category": "Books & Writing",
-   "tags": [
-    "Living Well"
-   ],
-   "excerpt": "At the dawn of my twenties, lonely, destitute, and disoriented by the demands of making a new life in an alien world, I started keeping notes on my search for meaning while working four jobs to pay my way through college. On October 23, 2006, I began sharing…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/spac2.jpg?resize=680%2C425&amp;ssl=1",
-   "words": 552,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "6bb5e990996a",
-   "title": "The Map to the Route of Your Life",
-   "link": "https://www.themarginalian.org/2026/10/17/benedetti-ruta/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-17T21:37:38.000Z",
-   "fetched": "2026-10-18T06:44:52.988Z",
-   "category": "Books & Writing",
-   "tags": [],
-   "excerpt": "No one will map for you the path by which you must cross the wilderness of your own life — not your parents or your teachers, not your heroes or your lovers, not the self-help books or Shakespeare’s sonnets. Some may give you signposts, some may become…",
-   "image": null,
-   "words": 690,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "63cec495c71d",
-   "title": "Bloom: A Touching Animated Short Film about Depression and What It Takes to Recover the Light of Being",
-   "link": "https://www.themarginalian.org/2026/10/17/bloom-depression/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-17T21:30:20.000Z",
-   "fetched": "2026-10-18T06:44:53.443Z",
-   "category": "Music & Film",
-   "tags": [
-    "Mind & Psychology"
-   ],
-   "excerpt": "How the warm rays of hope and healing enter the dark inner chamber of leaden loneliness through the unexpected cracks of kindness.",
-   "image": null,
-   "words": 509,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "dbc67a527266",
-   "title": "The Single Most Effective Remedy for Despair: Advice from T.H. White’s Merlyn",
-   "link": "https://www.themarginalian.org/2026/10/17/t-h-white-once-and-future-king-merlyn/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-17T17:39:25.000Z",
-   "fetched": "2026-10-18T06:44:53.895Z",
-   "category": "Books & Writing",
-   "tags": [],
-   "excerpt": "\"Learn why the world wags and what wags it. That is the only thing which the mind can never exhaust, never alienate, never be tortured by, never fear or distrust, and never dream of regretting.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2020/01/TheOnceAndFutureKing_white.jpg?fit=320%2C516&amp;ssl=1",
-   "words": 792,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "e63f10723ad2",
-   "title": "Can We Ditch BMI for an Obesity Index That Predicts Disease Risk Better?",
-   "link": "https://nautil.us/can-we-ditch-bmi-for-an-obesity-index-that-predicts-disease-risk-better-1285877/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-10-17T14:00:00.000Z",
-   "fetched": "2026-10-18T06:44:57.159Z",
-   "category": "Living Well",
-   "tags": [],
-   "excerpt": "It’s ridiculously simplistic and nearly two centuries old The post Can We Ditch BMI for an Obesity Index That Predicts Disease Risk Better? appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/shutterstock_2167939339.jpg?w=564",
-   "words": 445,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "8d0271c278fb",
-   "title": "Replacing Just 10 Percent of Ultra‑processed Foods with Whole Foods Linked to Drop in Bowel Cancer Rate",
-   "link": "https://nautil.us/replacing-just-10-percent-of-ultra-processed-foods-with-whole-foods-linked-to-drop-in-bowel-cancer-rate-1285872/",
-   "feed": "Nautilus",
-   "author": "Erikka Loftfield",
-   "published": "2026-10-17T12:00:00.000Z",
-   "fetched": "2026-10-18T06:44:57.971Z",
-   "category": "Art & Design",
-   "tags": [],
-   "excerpt": "Examples of ultra processed foods include many supermarket breads, cured meats and some breakfast cereals The post Replacing Just 10 Percent of Ultra‑processed Foods with Whole Foods Linked to Drop in Bowel Cancer Rate appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/AdobeStock_1876570944.jpeg?w=564",
-   "words": 768,
-   "minutes": 3,
    "fullText": true
   },
   {
