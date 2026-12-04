@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T07:09:39.431Z",
+ "generatedAt": "2026-12-04T14:47:05.037Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -26,7 +26,7 @@
    "name": "Aeon",
    "site": "https://aeon.co",
    "ok": true,
-   "added": 1
+   "added": 3
   },
   {
    "name": "Psyche",
@@ -38,13 +38,13 @@
    "name": "Austin Kleon",
    "site": "https://austinkleon.com",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "name": "Open Culture",
    "site": "https://www.openculture.com",
    "ok": true,
-   "added": 2
+   "added": 3
   },
   {
    "name": "The Public Domain Review",
@@ -56,16 +56,328 @@
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 6
+   "added": 8
   },
   {
    "name": "Farnam Street",
    "site": "https://fs.blog",
    "ok": true,
-   "added": 0
+   "added": 1
   }
  ],
  "articles": [
+  {
+   "id": "f62b74b8f744",
+   "title": "Gift These Science Books This Holiday Season",
+   "link": "https://nautil.us/gift-these-science-books-this-year-1287323/",
+   "feed": "Nautilus",
+   "author": "Dan Falk",
+   "published": "2026-12-04T13:00:00.000Z",
+   "fetched": "2026-12-04T14:47:00.108Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Ten titles that could make the perfect presents for the thinkers on your list The post Gift These Science Books This Holiday Season appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/book-hero.jpg?w=564",
+   "words": 1224,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "305497804f38",
+   "title": "When I vanished",
+   "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+   "feed": "Aeon",
+   "author": "Webb Wright",
+   "published": "2026-12-04T11:00:00.000Z",
+   "fetched": "2026-12-04T14:46:53.513Z",
+   "category": "Mind & Psychology",
+   "tags": [
+    "Science",
+    "Philosophy"
+   ],
+   "excerpt": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed- by Webb WrightRead on Aeon",
+   "image": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=jpeg",
+   "words": 3619,
+   "minutes": 16,
+   "fullText": true
+  },
+  {
+   "id": "d93e7be588a1",
+   "title": "How the ‘surreal’ was drained of its radical potential",
+   "link": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+   "feed": "Psyche",
+   "author": "Brittany Rosemary Jones",
+   "published": "2026-12-04T11:00:00.000Z",
+   "fetched": "2026-12-04T14:46:55.853Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Books & Writing",
+    "Art & Design"
+   ],
+   "excerpt": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to- by Brittany Rosemary JonesRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=jpeg",
+   "words": 1467,
+   "minutes": 6,
+   "fullText": true
+  },
+  {
+   "id": "f3474fd69957",
+   "title": "The Strange World of Soviet Animated Propaganda Films: When Cartoons Became Tools of Communist Propaganda",
+   "link": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-04T09:00:34.000Z",
+   "fetched": "2026-12-04T14:46:57.704Z",
+   "category": "Music & Film",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "If you’re an American of a certain age, you remember when the Soviet Union was the enemy. Those memories will be all the more vivid if you’re young enough not to have been an adult during the Cold War. By the nineteen-eighties, the notion that only America…",
+   "image": "https://i.ytimg.com/vi/NIXrIH9i-qQ/maxresdefault.jpg",
+   "words": 525,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "972977f00808",
+   "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
+   "link": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-04T00:30:00.000Z",
+   "fetched": "2026-12-04T14:47:00.675Z",
+   "category": "Science",
+   "tags": [
+    "History"
+   ],
+   "excerpt": "Just how great was he? The post Mathematicians Take on the Siege Warfare Strategies of Alexander the Great appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Alexander_Mosaic_detail_of_Alexander_the_Great_3x4_cropped.jpg?w=564",
+   "words": 484,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "7104aca99fea",
+   "title": "Can “Beginner’s Mind” Help AI with Creativity?",
+   "link": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-03T22:00:00.000Z",
+   "fetched": "2026-12-04T14:47:01.236Z",
+   "category": "Technology",
+   "tags": [
+    "Creativity"
+   ],
+   "excerpt": "Less data may be more when it comes to certain kinds of AI problem solving The post Can “Beginner’s Mind” Help AI with Creativity? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_4190957203.jpg?w=564",
+   "words": 799,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "3fd9f640f8a3",
+   "title": "The Molecular Secrets of the Water Bear’s Remarkable Resilience",
+   "link": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-03T21:00:00.000Z",
+   "fetched": "2026-12-04T14:47:01.773Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "How tardigrades survive drying out The post The Molecular Secrets of the Water Bear’s Remarkable Resilience appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Ark_van_Noach_3.0_door_Arno_Coenen_Eusebiuskerk_Arnhem_01_cropped.jpg?w=564",
+   "words": 432,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "87f378d0acf4",
+   "title": "New Evidence Suggests Exposing Babies to Nuts Curbs Serious Food Allergies Later",
+   "link": "https://nautil.us/new-evidence-suggests-exposing-babies-to-nuts-curbs-serious-food-allergies-later-1287309/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-03T20:00:00.000Z",
+   "fetched": "2026-12-04T14:47:02.325Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "Let them eat peanut butter The post New Evidence Suggests Exposing Babies to Nuts Curbs Serious Food Allergies Later appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2509568425.jpg?w=564",
+   "words": 468,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "e3c4631e41f2",
+   "title": "This Incredibly Detailed Milky Way Simulation Gets Down to Individual Stars",
+   "link": "https://nautil.us/this-incredibly-detailed-milky-way-simulation-gets-down-to-individual-stars-1287303/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-03T19:00:00.000Z",
+   "fetched": "2026-12-04T14:47:02.880Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "The universe in high resolution The post This Incredibly Detailed Milky Way Simulation Gets Down to Individual Stars appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-simulation.jpg?w=564",
+   "words": 410,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "7f4df20ba3ad",
+   "title": "This “Forgotten Organ” Plays a Key Role in Ovarian Development",
+   "link": "https://nautil.us/this-forgotten-organ-plays-a-key-role-in-ovarian-development-1287295/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-03T17:00:00.000Z",
+   "fetched": "2026-12-04T14:47:03.414Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Meet rete ovarii The post This “Forgotten Organ” Plays a Key Role in Ovarian Development appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/PNAS_CP_bandeau.jpeg?w=564",
+   "words": 513,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "2299b9c4e617",
+   "title": "New Species of Clam Found in the Gullet of an Urchin",
+   "link": "https://nautil.us/new-species-of-clam-found-in-the-gullet-of-an-urchin-1287298/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-03T15:00:00.000Z",
+   "fetched": "2026-12-04T14:47:03.946Z",
+   "category": "Nature",
+   "tags": [
+    "Books & Writing",
+    "Living Well"
+   ],
+   "excerpt": "This “throat inhabitant” is one of the few known bivalve species that live inside their hosts The post New Species of Clam Found in the Gullet of an Urchin appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/sea_clam_header.jpg?w=564",
+   "words": 489,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "875d22fa2afd",
+   "title": "What It’s Like to Be an Owl",
+   "link": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-03T14:51:42.000Z",
+   "fetched": "2026-12-04T14:46:52.222Z",
+   "category": "Books & Writing",
+   "tags": [
+    "Science",
+    "Nature"
+   ],
+   "excerpt": "“We need another and a wiser and perhaps a more mystical concept of animals,” the great nature writer Henry Beston wrote in his lovely century-old meditation on otherness and the web of life. “In a world older and more complete than ours they move finished…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/whatanowlknows_ackerman.jpg?fit=320%2C486&amp;ssl=1",
+   "words": 908,
+   "minutes": 4,
+   "fullText": true
+  },
+  {
+   "id": "0f4f256ea6f8",
+   "title": "A people’s history of cement",
+   "link": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
+   "feed": "Aeon",
+   "author": "Aeon Video",
+   "published": "2026-12-03T11:01:00.000Z",
+   "fetched": "2026-12-04T14:46:54.195Z",
+   "category": "History",
+   "tags": [],
+   "excerpt": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA- by Aeon VideoWatch on Aeon",
+   "image": "https://images.aeonmedia.co/images/a724da12-a40b-4a6a-a78d-ab30188b1288/a-people_s-history-of-cement-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+   "words": 125,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "8b01dad1f0b2",
+   "title": "Should women be kings?",
+   "link": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+   "feed": "Aeon",
+   "author": "Zachary H Garfield",
+   "published": "2026-12-03T11:00:00.000Z",
+   "fetched": "2026-12-04T14:46:54.902Z",
+   "category": "Society & Culture",
+   "tags": [
+    "History"
+   ],
+   "excerpt": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises- by Zachary H GarfieldRead on Aeon",
+   "image": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=jpeg",
+   "words": 5323,
+   "minutes": 23,
+   "fullText": true
+  },
+  {
+   "id": "be6efc5d6556",
+   "title": "Anatomy of a fall",
+   "link": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
+   "feed": "Psyche",
+   "author": "Vicky Grut",
+   "published": "2026-12-03T11:00:00.000Z",
+   "fetched": "2026-12-04T14:46:56.470Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself- by Vicky GrutRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/28174f44-bcd8-4543-8b1c-15732302f0a7/sz-par183703.jpg?top=133&left=0&cropWidth=2544&cropHeight=1431&width=1200&quality=75&format=jpeg",
+   "words": 1784,
+   "minutes": 8,
+   "fullText": true
+  },
+  {
+   "id": "3cb4414f41ed",
+   "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
+   "link": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+   "feed": "Farnam Street",
+   "author": "Craig",
+   "published": "2026-12-03T10:55:00.000Z",
+   "fetched": "2026-12-04T14:47:04.628Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table. Ron came from Target, where every single store carried 100,000 items. “Is this … it?” he asked Jobs. Yet every…",
+   "image": null,
+   "words": 320,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "5c3d5c5423dc",
+   "title": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
+   "link": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-03T10:01:45.000Z",
+   "fetched": "2026-12-04T14:46:58.139Z",
+   "category": "Philosophy",
+   "tags": [
+    "History"
+   ],
+   "excerpt": "Plato’s Allegory of the Cave doesn’t usually require much explanation. Most people, even the more perceptive sort of children, grasp right away its broader implications about knowledge, entertainment, and the control of perception. Even those listeners whom…",
+   "image": "https://i.ytimg.com/vi/eAbS1zCbqMA/maxresdefault.jpg",
+   "words": 527,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "bc37631d6b5f",
+   "title": "The Revolution Has Been Digitized: View 2,400 Radical Political Posters Online",
+   "link": "https://www.openculture.com/2026/12/view-2400-radical-political-posters-online.html",
+   "feed": "Open Culture",
+   "author": "OC",
+   "published": "2026-12-03T09:00:22.000Z",
+   "fetched": "2026-12-04T14:46:58.576Z",
+   "category": "History",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "I recently heard someone say his college-bound nephew asked him, “What’s a union?” Whether you love unions, loathe them, or remain indifferent, the fact that an ostensibly educated young person might have such a significant gap in their knowledge should cause…",
+   "image": "https://cdn8.openculture.com/wp-content/uploads/2015/07/labadiecollectionposter07.jpg",
+   "words": 679,
+   "minutes": 3,
+   "fullText": true
+  },
   {
    "id": "0b16912e768c",
    "title": "Can Physics Help You Avoid Getting Sick From Long Holiday Shopping Lines?",
@@ -96,6 +408,22 @@
    "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2159969431.jpg?w=564",
    "words": 647,
    "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "4dd6aeaa63f5",
+   "title": "So You Want to Change Your Life",
+   "link": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-02T20:54:18.000Z",
+   "fetched": "2026-12-04T14:46:52.674Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "SO YOU WANT TO CHANGE YOUR LIFE by Maria Popova Yes, you could put a continent between you and all you have ever been or done and part it to become an ocean. You could lift off thirty thousand feet above the fossil footprints left by the mastodon of your…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova_0.jpg?resize=680%2C613&amp;ssl=1",
+   "words": 258,
+   "minutes": 1,
    "fullText": true
   },
   {
@@ -8268,264 +8596,6 @@
    "excerpt": "Smack in the middle of Pink Floyd’s classic Dark Side of the Moon sits a song many listeners may hear as an extended bridge between the two true centerpieces, “Time” and “Money.” But I’ve always thought of “The Great Gig in the Sky” as the album’s true…",
    "image": "https://i.ytimg.com/vi/8uQ11mlmtiI/maxresdefault.jpg",
    "words": 468,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "7c3e20044b7a",
-   "title": "Love After Life: Nobel-Winning Physicist Richard Feynman’s Extraordinary Letter to His Departed Wife",
-   "link": "https://www.themarginalian.org/2026/10/19/richard-feynman-arline-letter/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-19T23:27:53.000Z",
-   "fetched": "2026-10-20T06:48:18.124Z",
-   "category": "Living Well",
-   "tags": [
-    "Science"
-   ],
-   "excerpt": "Where the hard edge of physics meets the vulnerable metaphysics of the human heart.",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/05/richardfeynman_gleick.jpg?fit=320%2C498&amp;ssl=1",
-   "words": 2793,
-   "minutes": 12,
-   "fullText": true
-  },
-  {
-   "id": "ca87979662b7",
-   "title": "Walking May Improve Your Attention Span",
-   "link": "https://nautil.us/walking-may-improve-your-attention-span-1285936/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-10-19T23:00:00.000Z",
-   "fetched": "2026-10-20T06:48:24.673Z",
-   "category": "Mind & Psychology",
-   "tags": [],
-   "excerpt": "One more reason to get those steps in The post Walking May Improve Your Attention Span appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/shutterstock_2051774690.jpg?w=564",
-   "words": 319,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "2e4a316a5530",
-   "title": "Longevity Research Has a Bullshit Problem",
-   "link": "https://nautil.us/longevity-research-has-a-bullshit-problem-1285933/",
-   "feed": "Nautilus",
-   "author": "Saul Justin Newman",
-   "published": "2026-10-19T22:00:00.000Z",
-   "fetched": "2026-10-20T06:48:25.239Z",
-   "category": "Science",
-   "tags": [
-    "Society & Culture",
-    "Nature"
-   ],
-   "excerpt": "How impossible ages, lost paperwork, and invented biographies become scientific fact The post Longevity Research Has a Bullshit Problem appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/shutterstock_2828013391.jpg?w=564",
-   "words": 1691,
-   "minutes": 7,
-   "fullText": true
-  },
-  {
-   "id": "490a52a12b7e",
-   "title": "“It Feels Like Something Out of Science Fiction”: Astronomers Find First Green Star",
-   "link": "https://nautil.us/it-feels-like-something-out-of-science-fiction-astronomers-find-first-green-star-1285927/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-10-19T21:00:00.000Z",
-   "fetched": "2026-10-20T06:48:25.783Z",
-   "category": "Science",
-   "tags": [],
-   "excerpt": "The universe just got a little more colorful The post “It Feels Like Something Out of Science Fiction”: Astronomers Find First Green Star appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/Green_WD_V3.jpg?w=564",
-   "words": 576,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "ed459a38a27f",
-   "title": "The Wildlife Photo of the Year May Break Your Heart",
-   "link": "https://nautil.us/the-wildlife-photo-of-the-year-may-break-your-heart-1285913/",
-   "feed": "Nautilus",
-   "author": "David Nield",
-   "published": "2026-10-19T20:00:00.000Z",
-   "fetched": "2026-10-20T06:48:26.521Z",
-   "category": "Nature",
-   "tags": [
-    "Art & Design"
-   ],
-   "excerpt": "The circle of life fully on display The post The Wildlife Photo of the Year May Break Your Heart appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/wildlife_header.jpeg?w=564",
-   "words": 627,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "27d538e90528",
-   "title": "Teen Girls Are Now More Likely to Vape Than Boys",
-   "link": "https://nautil.us/teen-girls-are-now-more-likely-to-vape-than-boys-1285910/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-10-19T18:32:46.000Z",
-   "fetched": "2026-10-20T06:48:27.069Z",
-   "category": "Mind & Psychology",
-   "tags": [],
-   "excerpt": "With the advent of e-cigarettes, millions of smokers gained a way to get their nicotine fix without many of the negative health effects of lighting tobacco on fire. Of course, because the technology is relatively new, there’s plenty we don’t know about any…",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/shutterstock_2705779823.jpg?w=564",
-   "words": 514,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "4a46e0285d48",
-   "title": "How Our Brains Read Emotions in Other People",
-   "link": "https://nautil.us/how-our-brains-read-emotions-in-other-people-1285896/",
-   "feed": "Nautilus",
-   "author": "Kristen French",
-   "published": "2026-10-19T17:00:00.000Z",
-   "fetched": "2026-10-20T06:48:27.605Z",
-   "category": "Mind & Psychology",
-   "tags": [],
-   "excerpt": "This multisensory process engages many brain networks at once The post How Our Brains Read Emotions in Other People appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/shutterstock_1462667174.jpg?w=564",
-   "words": 584,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "cb8b0318db2f",
-   "title": "Watch This Snake Cartwheel Away From Danger",
-   "link": "https://nautil.us/watch-this-snake-cartwheel-away-from-danger-1285899/",
-   "feed": "Nautilus",
-   "author": "David Nield",
-   "published": "2026-10-19T15:00:00.000Z",
-   "fetched": "2026-10-20T06:48:28.132Z",
-   "category": "Miscellany",
-   "tags": [],
-   "excerpt": "Keep on rolling The post Watch This Snake Cartwheel Away From Danger appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/Snake_header.jpg?w=564",
-   "words": 319,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "d836feff3015",
-   "title": "When Relationships Change: Anne Morrow Lindbergh on Embracing the Intermittency and Mutability of Love",
-   "link": "https://www.themarginalian.org/2026/10/19/anne-morrow-lindbergh-change/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-19T12:41:08.000Z",
-   "fetched": "2026-10-20T06:48:18.574Z",
-   "category": "Living Well",
-   "tags": [],
-   "excerpt": "\"All living relationships are in process of change, of expansion, and must perpetually be building themselves new forms.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/02/giftfromthesea_lindbergh.jpg?fit=320%2C501&amp;ssl=1",
-   "words": 2055,
-   "minutes": 9,
-   "fullText": true
-  },
-  {
-   "id": "b223914cb810",
-   "title": "A vocabulary for the future: nature",
-   "link": "https://aeon.co/videos/theres-nothing-inherently-good-in-the-natural-argues-bruno-latour",
-   "feed": "Aeon",
-   "author": "Aeon Video",
-   "published": "2026-10-19T10:01:00.000Z",
-   "fetched": "2026-10-20T06:48:19.368Z",
-   "category": "Nature",
-   "tags": [],
-   "excerpt": "For the philosopher Bruno Latour, seeing anything ‘natural’ as good and the ‘artificial’ as bad is perversely human-centric- by Aeon VideoWatch on Aeon",
-   "image": "https://images.aeonmedia.co/images/139bbf22-6495-44df-aaee-cc5418d39c57/a-vocabulary-for-the-future-nature-landscape-1.jpg?width=1200&quality=75&format=jpeg",
-   "words": 181,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "ab40a5364c5c",
-   "title": "Portraits of another life: Nemo Gould",
-   "link": "https://psyche.co/videos/i-take-silly-very-seriously-a-kinetic-sculptors-credo-of-creation",
-   "feed": "Psyche",
-   "author": "Psyche Video",
-   "published": "2026-10-19T10:01:00.000Z",
-   "fetched": "2026-10-20T06:48:20.956Z",
-   "category": "Creativity",
-   "tags": [
-    "Art & Design"
-   ],
-   "excerpt": "Driven by childhood curiosity, a sculptor turns discarded objects into kinetic artworks that are the antidote to AI slop- Video by Portraits of Another LifeWatch on Psyche",
-   "image": "https://images.aeonmedia.co/images/93a223b5-fad2-48ab-b203-aad45eeb404d/nemo-gould-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
-   "words": 192,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "680a811fe0ad",
-   "title": "Horrible, unmanly, indispensable",
-   "link": "https://aeon.co/essays/the-renaissance-gun-from-diabolical-device-to-popular-militias",
-   "feed": "Aeon",
-   "author": "Catherine Fletcher",
-   "published": "2026-10-19T10:00:00.000Z",
-   "fetched": "2026-10-20T06:48:19.946Z",
-   "category": "History",
-   "tags": [
-    "Society & Culture",
-    "Books & Writing"
-   ],
-   "excerpt": "Renaissance Italians saw the gun as the Devil’s work. But soon they embraced this unchivalrous – and necessary – weapon- by Catherine FletcherRead on Aeon",
-   "image": "https://images.aeonmedia.co/images/d5a13b73-fa43-4d25-a1ff-05f75220297e/essay-the_battle_of_pavia_1525_by_rupert_heller_-_nationalmuseum_stockholm.jpg?width=1200&quality=75&format=jpeg",
-   "words": 3704,
-   "minutes": 16,
-   "fullText": true
-  },
-  {
-   "id": "54d726c28069",
-   "title": "What life in Denmark shows about the power of emotional safety",
-   "link": "https://psyche.co/ideas/what-life-in-denmark-shows-about-the-power-of-emotional-safety",
-   "feed": "Psyche",
-   "author": "Ruth Aharoni Nielsen",
-   "published": "2026-10-19T10:00:00.000Z",
-   "fetched": "2026-10-20T06:48:21.511Z",
-   "category": "Mind & Psychology",
-   "tags": [
-    "Society & Culture"
-   ],
-   "excerpt": "A deep sense of ease – what the Danes call ‘tryg’ – is a collective responsibility that allows individuals to flourish- by Ruth Aharoni NielsenRead on Psyche",
-   "image": "https://images.aeonmedia.co/images/9993322b-6a48-4f71-9f43-f1b582fb5233/sz-lon55380.jpg?top=252&left=0&cropWidth=2432&cropHeight=1368&width=1200&quality=75&format=jpeg",
-   "words": 1688,
-   "minutes": 7,
-   "fullText": true
-  },
-  {
-   "id": "e165832d736f",
-   "title": "The Dark Story Behind Edgar Allan Poe’s Most Famous Photograph, Taken Four Days After a Laudanum Overdose",
-   "link": "https://www.openculture.com/2026/10/the-dark-story-behind-edgar-allan-poes-most-famous-photograph.html",
-   "feed": "Open Culture",
-   "author": "Colin Marshall",
-   "published": "2026-10-19T09:00:35.000Z",
-   "fetched": "2026-10-20T06:48:22.876Z",
-   "category": "Books & Writing",
-   "tags": [
-    "Art & Design"
-   ],
-   "excerpt": "In the Halloween season, one American writer comes to mind more often than any other: Edgar Allan Poe. That owes in large part to his famously macabre tales like “The Tell-Tale Heart,” “The Cask of Amontillado,” and “The Masque of the Red Death,” written…",
-   "image": "https://cdn8.openculture.com/2026/10/18212908/poe.jpg",
-   "words": 625,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "ec6646b3f7c5",
-   "title": "When a Cat Co-Authored a Paper in a Leading Physics Journal (1975)",
-   "link": "https://www.openculture.com/2026/10/when-a-cat-co-authored-a-paper-in-a-leading-physics-journal.html",
-   "feed": "Open Culture",
-   "author": "OC",
-   "published": "2026-10-19T08:00:09.000Z",
-   "fetched": "2026-10-20T06:48:23.298Z",
-   "category": "Science",
-   "tags": [
-    "Creativity"
-   ],
-   "excerpt": "Back in 1975, Jack H. Hetherington, a physics professor at Michigan State University, wrote a research paper on low–temperature physics for the respected scientific journal Physical Review Letters. Before sending it off, Hetherington asked a colleague to…",
-   "image": "https://cdn8.openculture.com/2017/07/04214343/FDC-Willard.jpg",
-   "words": 423,
    "minutes": 2,
    "fullText": true
   },
