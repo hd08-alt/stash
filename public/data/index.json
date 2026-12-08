@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T19:11:39.620Z",
+ "generatedAt": "2026-12-08T18:16:46.640Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,19 +20,19 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 1
+   "added": 3
   },
   {
    "name": "Aeon",
    "site": "https://aeon.co",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Psyche",
    "site": "https://psyche.co",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Austin Kleon",
@@ -50,22 +50,315 @@
    "name": "The Public Domain Review",
    "site": "https://publicdomainreview.org",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 3
+   "added": 7
   },
   {
    "name": "Farnam Street",
    "site": "https://fs.blog",
    "ok": true,
-   "added": 0
+   "added": 1
   }
  ],
  "articles": [
+  {
+   "id": "59c917a7f7bb",
+   "title": "Licence to Share: A Q&amp;A with Creative Commons at 25\n",
+   "link": "https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25",
+   "feed": "The Public Domain Review",
+   "author": "",
+   "published": "2026-12-08T17:02:00.000Z",
+   "fetched": "2026-12-08T18:16:39.500Z",
+   "category": "Creativity",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "A quarter century after its founding, Creative Commons reflects on its origins, its evolution as an organisation, and the challenges facing the commons in the age of AI.",
+   "image": "https://publicdomainreview.org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+   "words": 2350,
+   "minutes": 10,
+   "fullText": true
+  },
+  {
+   "id": "cbc31829c50d",
+   "title": "Everyone is a Suspect in the Age of AI Private Eyes",
+   "link": "https://nautil.us/everyone-is-a-suspect-in-the-age-of-ai-private-eyes-1287450/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-08T17:00:00.000Z",
+   "fetched": "2026-12-08T18:16:41.954Z",
+   "category": "Technology",
+   "tags": [],
+   "excerpt": "AI is tearing down the wall that kept ordinary people obscure The post Everyone is a Suspect in the Age of AI Private Eyes appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/AdobeStock_548085628.jpeg?w=564",
+   "words": 700,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "d9eafe3a50e0",
+   "title": "Witness the Wonder of the First Gelatinous, Semi-transparent Glass Salp to Live Exclusively in the Deep Sea",
+   "link": "https://nautil.us/witness-the-wonder-of-the-first-gelatinous-semi-transparent-glass-salp-to-live-exclusively-in-the-deep-sea-1287436/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-08T15:00:00.000Z",
+   "fetched": "2026-12-08T18:16:42.556Z",
+   "category": "Nature",
+   "tags": [
+    "Living Well"
+   ],
+   "excerpt": "Send a roving robotic camera down into the deep sea, and there’s a good chance it’ll capture some weird and wonderful sights—and very often a new species or two as well. A study just published in the journal Marine Biodiversity details the recently discovered…",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/02-single.jpg?w=564",
+   "words": 365,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "33ac926a1bbd",
+   "title": "Researchers Crack the Code of a Brass Padlock from 400-Year-Old Shipwreck",
+   "link": "https://nautil.us/researchers-crack-the-code-of-a-brass-padlock-from-400-year-old-shipwreck-1287433/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-08T13:00:00.000Z",
+   "fetched": "2026-12-08T18:16:43.123Z",
+   "category": "History",
+   "tags": [],
+   "excerpt": "But what does it mean? The post Researchers Crack the Code of a Brass Padlock from 400-Year-Old Shipwreck appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/padlock.jpg?w=564",
+   "words": 429,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "35a9f487271d",
+   "title": "The whole of capitalism",
+   "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+   "feed": "Aeon",
+   "author": "Sven Beckert",
+   "published": "2026-12-08T11:00:00.000Z",
+   "fetched": "2026-12-08T18:16:34.940Z",
+   "category": "Society & Culture",
+   "tags": [
+    "History"
+   ],
+   "excerpt": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present- by Sven BeckertRead on Aeon",
+   "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=jpeg",
+   "words": 6176,
+   "minutes": 27,
+   "fullText": true
+  },
+  {
+   "id": "4eea3c087f63",
+   "title": "Your daydreams are stranger than you think",
+   "link": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+   "feed": "Psyche",
+   "author": "Jennifer M Windt & Manuela Kirberg",
+   "published": "2026-12-08T11:00:00.000Z",
+   "fetched": "2026-12-08T18:16:35.833Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life- by Jennifer M Windt & Manuela KirbergRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+   "words": 1702,
+   "minutes": 7,
+   "fullText": true
+  },
+  {
+   "id": "d3dc93d9b830",
+   "title": "Someone else’s war",
+   "link": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+   "feed": "Psyche",
+   "author": "Sunita Neupane",
+   "published": "2026-12-08T11:00:00.000Z",
+   "fetched": "2026-12-08T18:16:36.408Z",
+   "category": "History",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war- by Sunita NeupaneRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/331a7662-94d1-4866-9e7c-71a0606892a4/bloodied-sneaker.jpg?top=231&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
+   "words": 1573,
+   "minutes": 7,
+   "fullText": true
+  },
+  {
+   "id": "b5b028f5022f",
+   "title": "When Walter Benjamin Expanded His Mind With Opium, Hashish & Mescaline (1927–1935)",
+   "link": "https://www.openculture.com/2026/12/when-walter-benjamin-expanded-his-mind-with-opium-hashish-mescaline-1927-1935.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-08T10:00:29.000Z",
+   "fetched": "2026-12-08T18:16:37.537Z",
+   "category": "Mind & Psychology",
+   "tags": [
+    "Books & Writing",
+    "History"
+   ],
+   "excerpt": "Though we may still find great value in Walter Benjamin’s philosophical essays such as “The Work of Art in the Age of Mechanical Reproduction” and “Theses on the Philosophy of History,” we probably wouldn’t want to live inside his head. “The period of…",
+   "image": "https://cdn8.openculture.com/2026/12/07224637/Psychedelic-Scholar-Portrait.png",
+   "words": 674,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "356ede71964d",
+   "title": "Harold T. Clark’s Talking Gloves for the Deaf and Blind (1917)\n",
+   "link": "https://publicdomainreview.org/collection/talking-gloves",
+   "feed": "The Public Domain Review",
+   "author": "Text by Mathilde Montpetit",
+   "published": "2026-12-08T09:18:00.000Z",
+   "fetched": "2026-12-08T18:16:40.166Z",
+   "category": "Society & Culture",
+   "tags": [],
+   "excerpt": "A gloved system of communication that served as an alternative to sign language.",
+   "image": "https://pdr-assets.b-cdn.net/collections/talking-gloves/talkingglovesfor00clarrich_0024-edit-thumb.jpg",
+   "words": 1072,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "b7aaabed2fdd",
+   "title": "Watch the First Film Adaptation of Mary Shelley’s Frankenstein (1910): It’s Now Restored by the Library of Congress",
+   "link": "https://www.openculture.com/2026/12/the-first-film-adaptation-of-mary-shelleys-frankenstein-restored.html",
+   "feed": "Open Culture",
+   "author": "OC",
+   "published": "2026-12-08T09:00:17.000Z",
+   "fetched": "2026-12-08T18:16:37.968Z",
+   "category": "Music & Film",
+   "tags": [
+    "Books & Writing"
+   ],
+   "excerpt": "In his Critique of Judgment Immanuel Kant made every attempt to separate the Sublime—the phenomenon that inspires reverence, awe, and imagination—from terror, horror, and monstrosity. But as Barbara Freeman argues, the distinctions fall apart. Nowhere do we…",
+   "image": "https://i.ytimg.com/vi/67ENQibFW9w/maxresdefault.jpg",
+   "words": 728,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "7f13f3008e74",
+   "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+   "link": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-08T06:37:23.000Z",
+   "fetched": "2026-12-08T18:16:33.059Z",
+   "category": "Books & Writing",
+   "tags": [
+    "Nature"
+   ],
+   "excerpt": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not easy knowing whether or not how you spend your time and mind and love…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/04/ogden_notknowing.jpg?fit=320%2C494&amp;ssl=1",
+   "words": 1127,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "3455d889e97c",
+   "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+   "link": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-08T03:43:11.000Z",
+   "fetched": "2026-12-08T18:16:33.519Z",
+   "category": "Living Well",
+   "tags": [
+    "Creativity"
+   ],
+   "excerpt": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2013/06/thoreaujournal.jpg?w=680&amp;ssl=1",
+   "words": 1157,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "bc976385710d",
+   "title": "Did Galileo Secretly Invent a Four-Lens Telescope?",
+   "link": "https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-07T23:00:00.000Z",
+   "fetched": "2026-12-08T18:16:43.796Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Unearthed manuscript reveals tantalizing clues The post Did Galileo Secretly Invent a Four-Lens Telescope? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/galileo-four-lens.jpg?w=564",
+   "words": 521,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "f5b8414ed552",
+   "title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
+   "link": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-07T22:27:29.000Z",
+   "fetched": "2026-12-08T18:16:33.989Z",
+   "category": "Books & Writing",
+   "tags": [
+    "Creativity"
+   ],
+   "excerpt": "In praise of the mundane, unquantifiable, impractical activities that feed creative work and fill life with meaning.",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/12/leguin_notimetospare.jpg?fit=320%2C483&amp;ssl=1",
+   "words": 1355,
+   "minutes": 6,
+   "fullText": true
+  },
+  {
+   "id": "44b989eb6780",
+   "title": "Check Out the First Stage of “Alpenglow” as Captured by an iPhone from Space",
+   "link": "https://nautil.us/check-out-the-first-stage-of-alpenglow-as-captured-by-an-iphone-from-space-1287424/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-07T22:00:00.000Z",
+   "fetched": "2026-12-08T18:16:44.363Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "A light show put on by nature The post Check Out the First Stage of “Alpenglow” as Captured by an iPhone from Space appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-alpen.jpg?w=564",
+   "words": 279,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "50bb85f72f65",
+   "title": "First Impressions Aren’t Just about Body Language After All",
+   "link": "https://nautil.us/first-impressions-arent-just-about-body-language-after-all-1287419/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-07T21:00:00.000Z",
+   "fetched": "2026-12-08T18:16:44.938Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Mind & Psychology"
+   ],
+   "excerpt": "Your words matter as much or more than your looks The post First Impressions Aren’t Just about Body Language After All appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2292837495.jpg?w=564",
+   "words": 834,
+   "minutes": 4,
+   "fullText": true
+  },
+  {
+   "id": "e5d5c7843ae6",
+   "title": "Archeologists May Have Discovered the Earliest Evidence of Incense Burning",
+   "link": "https://nautil.us/archeologists-may-have-discovered-the-earliest-evidence-of-incense-burning-1287416/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-07T20:00:00.000Z",
+   "fetched": "2026-12-08T18:16:45.527Z",
+   "category": "History",
+   "tags": [],
+   "excerpt": "Stone Age hippies burned aromatic incense as part of their rituals The post Archeologists May Have Discovered the Earliest Evidence of Incense Burning appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/pnas_2026-39632_Figure_1.jpg?w=564",
+   "words": 530,
+   "minutes": 2,
+   "fullText": true
+  },
   {
    "id": "6c5f12fc522c",
    "title": "How Warmer Weather Sparks More Bear Conflicts",
@@ -7971,161 +8264,37 @@
    "fullText": true
   },
   {
-   "id": "25b21d48dcd8",
-   "title": "Mother Bats’ Hearts Quicken When They Hear Baby’s Cries",
-   "link": "https://nautil.us/mother-bats-hearts-quicken-when-they-hear-babys-cries-1286069/",
-   "feed": "Nautilus",
-   "author": "Devin Reese",
-   "published": "2026-10-23T23:30:00.000Z",
-   "fetched": "2026-10-24T06:46:33.493Z",
-   "category": "Nature",
+   "id": "e45c105e369f",
+   "title": "“Earth Not a Globe”: Parallax’s Zetetic Astronomy (1865)\n",
+   "link": "https://publicdomainreview.org/collection/zetetic-astronomy",
+   "feed": "The Public Domain Review",
+   "author": "Text by Mathilde Montpetit",
+   "published": "2026-10-22T11:12:00.000Z",
+   "fetched": "2026-12-08T18:16:41.117Z",
+   "category": "Science",
    "tags": [],
-   "excerpt": "Like humans, bat moms are primed by evolution to spring into action The post Mother Bats’ Hearts Quicken When They Hear Baby’s Cries appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/AdobeStock_43134376.jpeg?w=564",
-   "words": 417,
-   "minutes": 2,
+   "excerpt": "A book more or less responsible for the revival of Flat Earth theories in the modern period.",
+   "image": "https://pdr-assets.b-cdn.net/collections/zetetic-astronomy/21523_1H-thumb.jpg",
+   "words": 1129,
+   "minutes": 5,
    "fullText": true
   },
   {
-   "id": "42f9d9843cb1",
-   "title": "Ice Age Europeans Were More Connected Than We Thought",
-   "link": "https://nautil.us/ice-age-europeans-were-more-connected-than-we-thought-1286066/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-10-23T22:00:00.000Z",
-   "fetched": "2026-10-24T06:46:34.168Z",
-   "category": "Science",
-   "tags": [],
-   "excerpt": "A prehistoric French woman’s DNA tells the story The post Ice Age Europeans Were More Connected Than We Thought appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/isturitz.png?w=564",
-   "words": 342,
+   "id": "7cddae9e203c",
+   "title": "The Science of Doing Your Best Work | Steven Kotler",
+   "link": "https://fs.blog/knowledge-project-podcast/steven-kotler/",
+   "feed": "Farnam Street",
+   "author": "Vicky",
+   "published": "2026-10-22T09:50:00.000Z",
+   "fetched": "2026-12-08T18:16:46.234Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Science"
+   ],
+   "excerpt": "Steven Kotler is a bestselling author and the executive director of the Flow Research Collective, where he studies the science of peak performance. Most of us have felt it. Hours disappear, everything else fades away, and the work seems to do itself. But…",
+   "image": "https://fs.blog/wp-content/uploads/2026/10/Screenshot-2026-10-26-at-14.53.49-300x169.png",
+   "words": 243,
    "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "d67488d4d447",
-   "title": "How Multiple Births Can Accelerate A Mother’s Biological Age",
-   "link": "https://nautil.us/how-multiple-births-can-accelerate-a-mothers-biological-age-1286063/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-10-23T21:00:00.000Z",
-   "fetched": "2026-10-24T06:46:34.758Z",
-   "category": "Science",
-   "tags": [
-    "Nature"
-   ],
-   "excerpt": "As any mom can tell you, having a baby takes a big toll. Growing an entire new human being inside your body demands a lot of resources, energy, and time and it can lead to dramatic physiological changes. There’s some evidence that child-bearing benefits…",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/shutterstock_2671078591.jpg?w=564",
-   "words": 383,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "5cc3942dc61b",
-   "title": "Was This the Exact Date of Van Gogh’s “Starry Night”?",
-   "link": "https://nautil.us/was-this-the-exact-date-of-van-goghs-starry-night-1286057/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-10-23T18:15:00.000Z",
-   "fetched": "2026-10-24T06:46:35.355Z",
-   "category": "Science",
-   "tags": [
-    "Art & Design"
-   ],
-   "excerpt": "Astronomers look beyond the stars in search of Van Gogh’s inspiration The post Was This the Exact Date of Van Gogh’s “Starry Night”? appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?w=564",
-   "words": 711,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "6d0969bf7a4c",
-   "title": "These Are the Most Stunning Weather Photos of the Year",
-   "link": "https://nautil.us/these-are-the-most-stunning-weather-photos-of-the-year-1286043/",
-   "feed": "Nautilus",
-   "author": "David Nield",
-   "published": "2026-10-23T15:59:40.000Z",
-   "fetched": "2026-10-24T06:46:35.949Z",
-   "category": "Nature",
-   "tags": [
-    "Art & Design"
-   ],
-   "excerpt": "The American Meteorological Society just announced the winners of its 2026 photo contest The post These Are the Most Stunning Weather Photos of the Year appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/10/weather_photo_header.jpeg?w=564",
-   "words": 447,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "4089621df71b",
-   "title": "How to Be Transformed When Things Fall Apart",
-   "link": "https://www.themarginalian.org/2026/10/23/when-things-fall-apart-pema-chodron/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-23T12:15:05.000Z",
-   "fetched": "2026-10-24T06:46:28.619Z",
-   "category": "Philosophy",
-   "tags": [
-    "Mind & Psychology",
-    "Living Well"
-   ],
-   "excerpt": "\"Only to the extent that we expose ourselves over and over to annihilation can that which is indestructible be found in us.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/07/whenthingsfallapart_chodron.jpg?fit=320%2C506&amp;ssl=1",
-   "words": 1729,
-   "minutes": 8,
-   "fullText": true
-  },
-  {
-   "id": "517e8a5e1e09",
-   "title": "Traction!",
-   "link": "https://aeon.co/essays/why-a-world-without-friction-is-a-world-without-progress",
-   "feed": "Aeon",
-   "author": "Jennifer R Vail",
-   "published": "2026-10-23T10:00:00.000Z",
-   "fetched": "2026-10-24T06:46:29.506Z",
-   "category": "Science",
-   "tags": [
-    "Art & Design"
-   ],
-   "excerpt": "Tribologists study friction: what happens when things rub together. It’s indispensable, from the wheel to the paths of stars- by Jennifer R VailRead on Aeon",
-   "image": "https://images.aeonmedia.co/images/44e36cdb-f3d7-45b0-8759-ba91f5eb550c/essay-friction.jpg?width=1200&quality=75&format=jpeg",
-   "words": 2662,
-   "minutes": 12,
-   "fullText": true
-  },
-  {
-   "id": "b3c845559b92",
-   "title": "Can you ever really think what someone else is thinking?",
-   "link": "https://psyche.co/ideas/can-you-ever-really-think-what-someone-else-is-thinking",
-   "feed": "Psyche",
-   "author": "Víctor Verdejo",
-   "published": "2026-10-23T10:00:00.000Z",
-   "fetched": "2026-10-24T06:46:30.452Z",
-   "category": "Philosophy",
-   "tags": [
-    "Society & Culture",
-    "Mind & Psychology"
-   ],
-   "excerpt": "To see how communication truly works, we should set aside the notion that different people can share the same thoughts- by Víctor VerdejoRead on Psyche",
-   "image": "https://images.aeonmedia.co/images/39a6a90b-5d06-4e39-82e1-ea1ab4d1b0e8/sz-2026-03-27t184149z_899378536_rc25dkaeghfu_rtrmadp_3_usa-trump-airports.jpg?top=122&left=0&cropWidth=2336&cropHeight=1314&width=1200&quality=75&format=jpeg",
-   "words": 1784,
-   "minutes": 8,
-   "fullText": true
-  },
-  {
-   "id": "495e3ebd005b",
-   "title": "Watch Rome Rise, Fall, and Rise Again in a Three-Minute 3D Timelapse",
-   "link": "https://www.openculture.com/2026/10/watch-rome-rise-fall-and-rise-again-in-a-three-minute-3d-timelapse.html",
-   "feed": "Open Culture",
-   "author": "Colin Marshall",
-   "published": "2026-10-23T08:00:05.000Z",
-   "fetched": "2026-10-24T06:46:31.627Z",
-   "category": "History",
-   "tags": [],
-   "excerpt": "Scholars disagree on when, exactly, Rome fell. But if you watch the new video from City 3D Timelapse above, you’ll understand the lack of debate on the question of whether it fell. Around the turn of the sixth century AD, buildings start vanishing at a rate…",
-   "image": "https://i.ytimg.com/vi/m7qqGQxfpGc/maxresdefault.jpg",
-   "words": 520,
-   "minutes": 2,
    "fullText": true
   },
   {
