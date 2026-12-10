@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T20:51:15.834Z",
+ "generatedAt": "2026-12-10T22:34:25.566Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,19 +20,19 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Aeon",
    "site": "https://aeon.co",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Psyche",
    "site": "https://psyche.co",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Austin Kleon",
@@ -50,13 +50,13 @@
    "name": "The Public Domain Review",
    "site": "https://publicdomainreview.org",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 10
+   "added": 7
   },
   {
    "name": "Farnam Street",
@@ -66,6 +66,237 @@
   }
  ],
  "articles": [
+  {
+   "id": "9530235d6efc",
+   "title": "The Genetic Secrets of the Immortal Jellyfish",
+   "link": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-10T21:00:00.000Z",
+   "fetched": "2026-12-10T22:34:21.476Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "When it gets stressed, it retreats to childhood The post The Genetic Secrets of the Immortal Jellyfish appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Turritopsisdohrnii.jpg?w=564",
+   "words": 487,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "0ab6240b894b",
+   "title": "What Happens in Your Brain When You Make a Budget?",
+   "link": "https://nautil.us/what-happens-in-your-brain-when-you-make-a-budget-1287529/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-10T20:00:00.000Z",
+   "fetched": "2026-12-10T22:34:22.071Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "A new signature of complex reasoning in monkeys The post What Happens in Your Brain When You Make a Budget? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_4228500269.jpg?w=564",
+   "words": 1431,
+   "minutes": 6,
+   "fullText": true
+  },
+  {
+   "id": "9e7bb150dd73",
+   "title": "Drinking Beer and Sharing Your Bed May Attract More Mosquitoes",
+   "link": "https://nautil.us/drinking-beer-and-sharing-your-bed-may-attract-more-mosquitoes-1287525/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-10T19:00:00.000Z",
+   "fetched": "2026-12-10T22:34:22.650Z",
+   "category": "Music & Film",
+   "tags": [],
+   "excerpt": "The little bloodsuckers love to crash a good party The post Drinking Beer and Sharing Your Bed May Attract More Mosquitoes appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Radboudumc_mosquito.jpg?w=564",
+   "words": 554,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "3ed4fccb3928",
+   "title": "Check Out This 3D Map of the Brain’s Subcortex That You Can Explore Yourself",
+   "link": "https://nautil.us/check-out-this-3d-map-of-the-brains-subcortex-that-you-can-explore-yourself-1287521/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-10T15:00:00.000Z",
+   "fetched": "2026-12-10T22:34:23.254Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "Only 7 percent of it had previously been mapped The post Check Out This 3D Map of the Brain’s Subcortex That You Can Explore Yourself appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/02-detail.jpg?w=564",
+   "words": 353,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "6dcc534e1584",
+   "title": "It’s Surprisingly Easy for Viruses to Travel From Your Bathroom to the Rest of the House",
+   "link": "https://nautil.us/its-surprisingly-easy-for-viruses-to-travel-from-your-bathroom-to-the-rest-of-the-house-1287518/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-10T14:00:00.000Z",
+   "fetched": "2026-12-10T22:34:23.821Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "An important PSA for cold, flu, and norovirus season The post It’s Surprisingly Easy for Viruses to Travel From Your Bathroom to the Rest of the House appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2816385017.jpg?w=564",
+   "words": 563,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "737b6a2ef7e5",
+   "title": "Why You Can Stop Putting Noses in Your Emoticons",
+   "link": "https://nautil.us/why-you-can-stop-putting-noses-in-your-emoticons-1287514/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-10T13:00:00.000Z",
+   "fetched": "2026-12-10T22:34:24.382Z",
+   "category": "Technology",
+   "tags": [],
+   "excerpt": "They’re just not very expressive The post Why You Can Stop Putting Noses in Your Emoticons appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Emoticons_Puck_1881.png?w=434",
+   "words": 508,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "2362328b4111",
+   "title": "Ani",
+   "link": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+   "feed": "Aeon",
+   "author": "Aeon Video",
+   "published": "2026-12-10T11:01:00.000Z",
+   "fetched": "2026-12-10T22:34:16.815Z",
+   "category": "Philosophy",
+   "tags": [],
+   "excerpt": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night- by Aeon VideoWatch on Aeon",
+   "image": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=jpeg",
+   "words": 159,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "052c9052377b",
+   "title": "Our vital systems",
+   "link": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+   "feed": "Aeon",
+   "author": "Nathalie Pettorelli",
+   "published": "2026-12-10T11:00:00.000Z",
+   "fetched": "2026-12-10T22:34:17.501Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing- by Nathalie PettorelliRead on Aeon",
+   "image": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=jpeg",
+   "words": 4055,
+   "minutes": 18,
+   "fullText": true
+  },
+  {
+   "id": "95bae88eb8b2",
+   "title": "How to find your way through a cancer diagnosis",
+   "link": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+   "feed": "Psyche",
+   "author": "Jane Clark",
+   "published": "2026-12-10T11:00:00.000Z",
+   "fetched": "2026-12-10T22:34:18.513Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you- by Jane ClarkRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/7fc9adc0-c71c-4a7e-9bc9-6c4970adf753/sz-compagnons-rnmrwtby_nu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=jpeg",
+   "words": 2578,
+   "minutes": 11,
+   "fullText": true
+  },
+  {
+   "id": "9d453039db3a",
+   "title": "What Really Happened to the Library of Alexandria? A Historian Sets the Record Straight",
+   "link": "https://www.openculture.com/2026/12/what-really-happened-to-the-library-of-alexandria.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-10T10:00:21.000Z",
+   "fetched": "2026-12-10T22:34:19.726Z",
+   "category": "Books & Writing",
+   "tags": [
+    "History"
+   ],
+   "excerpt": "The Library of Alexandria has remained a symbol much longer than it ever existed as a place. It has demonstrated its symbolic value in works from Gibbon’s account of Rome’s decline and fall to the Hollywood spectacle of Cleopatra to Carl Sagan’s Cosmos. And…",
+   "image": "https://i.ytimg.com/vi/M4WU8gqrgsQ/maxresdefault.jpg",
+   "words": 520,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "c0eacff75e98",
+   "title": "Wearable Books: In Medieval Times, They Took Old Manuscripts & Turned Them into Clothes",
+   "link": "https://www.openculture.com/2026/12/wearable-books-in-medieval-times.html",
+   "feed": "Open Culture",
+   "author": "OC",
+   "published": "2026-12-10T09:00:12.000Z",
+   "fetched": "2026-12-10T22:34:20.151Z",
+   "category": "History",
+   "tags": [
+    "Books & Writing"
+   ],
+   "excerpt": "I like old newspaper, smoothing it out to read about what was happening on the day an older relative packed away the good crystal or some other fragile tchotchke. Traveling in India, I dug how the snacks I purchased to eat on the train came wrapped in old…",
+   "image": "https://cdn8.openculture.com/2026/12/09215555/Parchement-fragment-inside-dress-from-Wienhausen-1.jpg",
+   "words": 401,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "9f474156c5f0",
+   "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
+   "link": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-10T04:23:04.000Z",
+   "fetched": "2026-12-10T22:34:14.737Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "\"People who for some reason find it impossible to think about themselves, and so really be themselves, try to make up for not thinking with doing.\"",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/laurariding_fourunpostedletters.jpg?fit=320%2C431&amp;ssl=1",
+   "words": 2132,
+   "minutes": 9,
+   "fullText": true
+  },
+  {
+   "id": "8f5b490ad625",
+   "title": "How Not to Waste Your Life",
+   "link": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-10T01:12:44.000Z",
+   "fetched": "2026-12-10T22:34:15.192Z",
+   "category": "Nature",
+   "tags": [
+    "Mind & Psychology",
+    "Books & Writing"
+   ],
+   "excerpt": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion; not…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/10/hawthorne_notebooks.jpg?fit=320%2C480&amp;ssl=1",
+   "words": 1207,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "1dcde3005416",
+   "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper",
+   "link": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-09T21:00:00.000Z",
+   "fetched": "2026-12-10T22:34:24.973Z",
+   "category": "Technology",
+   "tags": [],
+   "excerpt": "A conversation with a roboticist working to give machines a sense of touch The post Why Robots Can Do a Backflip but Can’t Change a Diaper appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_1614869377.jpg?w=564",
+   "words": 2465,
+   "minutes": 11,
+   "fullText": true
+  },
   {
    "id": "77d79608b7ff",
    "title": "Do Planthopper Insects Save Their Own Butts by Excreting Dew?",
@@ -98,6 +329,22 @@
    "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Campisano_265.jpeg?w=564",
    "words": 586,
    "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "b314765487cc",
+   "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
+   "link": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-09T18:00:15.000Z",
+   "fetched": "2026-12-10T22:34:15.648Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "It is not easy, in these lives haunted by loneliness and loss, menaced by war and heartbreak, witness to genocides and commonplace cruelties, to live in gratitude. And yet it may be the only thing that saves us from mere survival. In these blamethirsty times…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/03/migration_merwin.jpg?fit=320%2C478&amp;ssl=1",
+   "words": 547,
+   "minutes": 2,
    "fullText": true
   },
   {
@@ -8474,75 +8721,6 @@
    "image": "https://cdn8.openculture.com/2026/10/25223728/spider-man-music-1024x576.jpg",
    "words": 246,
    "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "a4d08a714c04",
-   "title": "20 Favorite Children’s Books from 20 Years of The Marginalian",
-   "link": "https://www.themarginalian.org/2026/10/25/20-childrens-books/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-25T20:13:16.000Z",
-   "fetched": "2026-10-26T06:53:31.103Z",
-   "category": "Books & Writing",
-   "tags": [],
-   "excerpt": "“Anyone who writes down to children is simply wasting his time,” E.B. White insisted. “You have to write up, not down. Children are demanding. They are the most attentive, curious, eager, observant, sensitive, quick, and generally congenial readers on earth.”…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/thelittleprince_original.jpg?w=325&amp;ssl=1",
-   "words": 425,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "18217eebfa9a",
-   "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-   "link": "https://www.themarginalian.org/2026/10/25/dark-wood-margaret-wise-brown-ofra-amit/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-25T19:38:12.000Z",
-   "fetched": "2026-10-26T06:53:31.560Z",
-   "category": "Books & Writing",
-   "tags": [
-    "Art & Design",
-    "Living Well"
-   ],
-   "excerpt": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Michael Strange, born Blanche Oelrichs, had cast an instant spell on Margaret — outspoken…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg?fit=320%2C516&amp;ssl=1",
-   "words": 1383,
-   "minutes": 6,
-   "fullText": true
-  },
-  {
-   "id": "5f19cfd8fe44",
-   "title": "20 Favorite Books from 20 Years of The Marginalian",
-   "link": "https://www.themarginalian.org/2026/10/24/20-books/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-25T01:46:12.000Z",
-   "fetched": "2026-10-26T06:53:32.022Z",
-   "category": "Books & Writing",
-   "tags": [],
-   "excerpt": "It is a beautiful dream, that there is something out there to instruct you how to live — a secret handed down by your parents or your teachers, a system like liberal arts education or cognitive behavioral therapy, a slogan held up by your heroes declaring the…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2018/04/leavesofgrass_margaretcook.jpg",
-   "words": 522,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "43648fb9ce42",
-   "title": "The Baloney Detection Kit: Carl Sagan’s Timeless Tenets of Critical Thinking",
-   "link": "https://www.themarginalian.org/2026/10/24/baloney-detection-kit-carl-sagan/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-24T20:52:43.000Z",
-   "fetched": "2026-10-26T06:53:32.489Z",
-   "category": "Science",
-   "tags": [
-    "Society & Culture"
-   ],
-   "excerpt": "Necessary cognitive fortification against propaganda, pseudoscience, and general falsehood.",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2013/06/demonhauntedworld_sagan.jpg?w=680&amp;ssl=1",
-   "words": 2455,
-   "minutes": 11,
    "fullText": true
   },
   {
