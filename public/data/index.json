@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:16:41.750Z",
+ "generatedAt": "2026-12-16T17:10:06.279Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,7 +20,7 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Aeon",
@@ -56,16 +56,171 @@
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 7
+   "added": 3
   },
   {
    "name": "Farnam Street",
    "site": "https://fs.blog",
    "ok": true,
-   "added": 1
+   "added": 0
   }
  ],
  "articles": [
+  {
+   "id": "856f5c57539c",
+   "title": "Why Do These Lizards Choose Sunny Spots to Poop?",
+   "link": "https://nautil.us/why-do-these-lizards-choose-sunny-spots-to-poop-1287673/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-16T17:00:00.000Z",
+   "fetched": "2026-12-16T17:10:04.342Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "The secret is in the seeds The post Why Do These Lizards Choose Sunny Spots to Poop? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/lizard-pooping-1.png?w=564",
+   "words": 318,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "42e9a39aaebf",
+   "title": "Why Your Holiday Memories Keep Changing",
+   "link": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
+   "feed": "Nautilus",
+   "author": "Gabrielle Principe",
+   "published": "2026-12-16T15:00:00.000Z",
+   "fetched": "2026-12-16T17:10:05.060Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "And how misremembering together can be a gift The post Why Your Holiday Memories Keep Changing appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2761917997.jpg?w=564",
+   "words": 1134,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "590c4e1a7ac1",
+   "title": "Eighteen Approachable, Enjoyable Books About Mathematicians",
+   "link": "https://nautil.us/eighteen-approachable-enjoyable-books-about-mathematicians-1287650/",
+   "feed": "Nautilus",
+   "author": "Jason Socrates Bardi",
+   "published": "2026-12-16T13:00:00.000Z",
+   "fetched": "2026-12-16T17:10:05.722Z",
+   "category": "Science",
+   "tags": [
+    "Books & Writing",
+    "History"
+   ],
+   "excerpt": "These books celebrate the human face of math The post Eighteen Approachable, Enjoyable Books About Mathematicians appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/book_hero.jpg?w=564",
+   "words": 1963,
+   "minutes": 9,
+   "fullText": true
+  },
+  {
+   "id": "39ca896c64ef",
+   "title": "Plato’s ship of state",
+   "link": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+   "feed": "Aeon",
+   "author": "Aeon Video",
+   "published": "2026-12-16T11:01:00.000Z",
+   "fetched": "2026-12-16T17:09:59.493Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Philosophy"
+   ],
+   "excerpt": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar?- by Aeon VideoWatch on Aeon",
+   "image": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+   "words": 213,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "4acf9a5d779a",
+   "title": "Why catharsis isn’t the answer to anger",
+   "link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+   "feed": "Psyche",
+   "author": "Amy Arthur",
+   "published": "2026-12-16T11:00:00.000Z",
+   "fetched": "2026-12-16T17:10:00.583Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach- by Amy ArthurRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
+   "words": 349,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "eef852164346",
+   "title": "How to become dirtbag rich",
+   "link": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+   "feed": "Psyche",
+   "author": "Blake Boles",
+   "published": "2026-12-16T11:00:00.000Z",
+   "fetched": "2026-12-16T17:10:01.250Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Living Well",
+    "Books & Writing"
+   ],
+   "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth- by Blake BolesRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=jpeg",
+   "words": 3368,
+   "minutes": 15,
+   "fullText": true
+  },
+  {
+   "id": "c33f44af5015",
+   "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
+   "link": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-16T10:00:43.000Z",
+   "fetched": "2026-12-16T17:10:02.486Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "Several generations of children around the world have now grown up hearing the story of Sadako Sasaki. Just two years old when the American atomic bomb detonated a mile from her home in Hiroshima in 1945, she at first seemed miraculously uninjured; only in…",
+   "image": "https://cdn8.openculture.com/2026/12/15185133/Screenshot-2026-12-15-at-7.03.06-PM.png",
+   "words": 539,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "ead2f6c1bc25",
+   "title": "Jorge Luis Borges Draws a Self-Portrait After Going Blind",
+   "link": "https://www.openculture.com/2026/12/borges-draws-a-self-portrait-after-going-blind.html",
+   "feed": "Open Culture",
+   "author": "OC",
+   "published": "2026-12-16T09:00:53.000Z",
+   "fetched": "2026-12-16T17:10:02.909Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "Jorge Luis Borges (1899–1986), one of the great writers to come out of Argentina, went blind when he was only 55 years old. As unsettling as it must have been, it wasn’t particularly a surprise. He once told The New York Times, “I knew I would go blind…",
+   "image": "https://cdn8.openculture.com/2026/12/15194756/Screenshot-2026-12-15-at-7.46.37-PM.png",
+   "words": 390,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "b99f7b457b2d",
+   "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
+   "link": "https://www.themarginalian.org/2026/12/15/dragonfly/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-16T00:27:14.000Z",
+   "fetched": "2026-12-16T17:09:58.127Z",
+   "category": "Science",
+   "tags": [
+    "Philosophy",
+    "Nature"
+   ],
+   "excerpt": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/encounteringdragonflies_williams.jpg?fit=320%2C480&amp;ssl=1",
+   "words": 832,
+   "minutes": 4,
+   "fullText": true
+  },
   {
    "id": "99a599a2df23",
    "title": "How Bats See Around Corners",
@@ -178,6 +333,24 @@
    "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/detail_as14-66-9306_orig.jpg?w=564",
    "words": 1306,
    "minutes": 6,
+   "fullText": true
+  },
+  {
+   "id": "53c6412b2118",
+   "title": "The Trouble with Love (and What to Do About It)",
+   "link": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-15T15:25:43.000Z",
+   "fetched": "2026-12-16T17:09:58.564Z",
+   "category": "Living Well",
+   "tags": [
+    "Books & Writing"
+   ],
+   "excerpt": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/09/pessoa_bookofdisquiet.jpg?fit=320%2C491&amp;ssl=1",
+   "words": 787,
+   "minutes": 3,
    "fullText": true
   },
   {
@@ -8224,61 +8397,6 @@
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/11/innerlandscape_maysarton.jpg?fit=320%2C488&amp;ssl=1",
    "words": 584,
    "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "8cb051923782",
-   "title": "Meteor of Joy: The Young People’s Chorus of New York City Sings Bird Divinations",
-   "link": "https://www.themarginalian.org/2026/10/31/meteor-of-joy-paola-prestini/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-31T18:01:08.000Z",
-   "fetched": "2026-11-01T07:02:21.885Z",
-   "category": "Music & Film",
-   "tags": [
-    "Living Well",
-    "Nature"
-   ],
-   "excerpt": "Children know the deepest truths about life, the elemental knowledge we unlearn in the act of living, those inarticulable truths music alone helps us remember. To hear children sing the secret wisdom of the heart is to be in the presence of something truer…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/choir_cards.jpg?resize=680%2C456&amp;ssl=1",
-   "words": 306,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "693eedf49905",
-   "title": "Albert Camus on the Three Antidotes to the Absurdity of Life",
-   "link": "https://www.themarginalian.org/2026/10/31/albert-camus-interview-absurd/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-31T12:34:44.000Z",
-   "fetched": "2026-11-01T07:02:22.360Z",
-   "category": "Books & Writing",
-   "tags": [
-    "Living Well"
-   ],
-   "excerpt": "\"In a world whose absurdity appears to be so impenetrable, we simply must reach a greater degree of understanding among men, a greater sincerity.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2015/11/albertcamus_essays.jpg?fit=263%2C388&amp;ssl=1",
-   "words": 783,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "e4cc4c68fabe",
-   "title": "Music and the Body: Richard Powers on the Power of Song",
-   "link": "https://www.themarginalian.org/2026/10/31/richard-powers-music/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-10-31T11:33:17.000Z",
-   "fetched": "2026-11-01T07:02:22.842Z",
-   "category": "Music & Film",
-   "tags": [
-    "Books & Writing"
-   ],
-   "excerpt": "\"The use of music is to remind us how short a time we have a body.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/10/richardpowers_thetimeofoursinging.jpg?fit=320%2C501&amp;ssl=1",
-   "words": 1315,
-   "minutes": 6,
    "fullText": true
   },
   {
