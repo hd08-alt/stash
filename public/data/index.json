@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:10:06.279Z",
+ "generatedAt": "2026-12-17T12:57:41.220Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,19 +20,19 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 2
+   "added": 3
   },
   {
    "name": "Aeon",
    "site": "https://aeon.co",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Psyche",
    "site": "https://psyche.co",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Austin Kleon",
@@ -44,13 +44,13 @@
    "name": "Open Culture",
    "site": "https://www.openculture.com",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "The Public Domain Review",
    "site": "https://publicdomainreview.org",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Nautilus",
@@ -62,10 +62,177 @@
    "name": "Farnam Street",
    "site": "https://fs.blog",
    "ok": true,
-   "added": 0
+   "added": 1
   }
  ],
  "articles": [
+  {
+   "id": "1479eb2832e6",
+   "title": "The search for dark matter",
+   "link": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+   "feed": "Aeon",
+   "author": "Aeon Video",
+   "published": "2026-12-17T11:01:00.000Z",
+   "fetched": "2026-12-17T12:57:34.835Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is- by Aeon VideoWatch on Aeon",
+   "image": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=jpeg",
+   "words": 28,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "3edd631dfbd1",
+   "title": "The afterlife of certainty",
+   "link": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+   "feed": "Aeon",
+   "author": "Henrick Karoliszyn",
+   "published": "2026-12-17T11:00:00.000Z",
+   "fetched": "2026-12-17T12:57:35.483Z",
+   "category": "Science",
+   "tags": [
+    "Mind & Psychology"
+   ],
+   "excerpt": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why?- by Henrick KaroliszynRead on Aeon",
+   "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg",
+   "words": 4206,
+   "minutes": 18,
+   "fullText": true
+  },
+  {
+   "id": "37598ff4641d",
+   "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+   "link": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+   "feed": "Psyche",
+   "author": "Ben Lovett",
+   "published": "2026-12-17T11:00:00.000Z",
+   "fetched": "2026-12-17T12:57:36.129Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled- by Ben LovettRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=jpeg",
+   "words": 2114,
+   "minutes": 9,
+   "fullText": true
+  },
+  {
+   "id": "697fb954f637",
+   "title": "Year In Review: The Knowledge Project",
+   "link": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+   "feed": "Farnam Street",
+   "author": "Craig",
+   "published": "2026-12-17T10:55:00.000Z",
+   "fetched": "2026-12-17T12:57:40.813Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of…",
+   "image": "https://fs.blog/wp-content/uploads/2026/12/2026-Best-Of-Show-Thumb-copy-scaled.png",
+   "words": 208,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "4026a01d5b80",
+   "title": "A Charlie Brown Christmas Performed Live: A Wonderful Jazz Rendition of Vince Guaraldi’s Beloved Soundtrack",
+   "link": "https://www.openculture.com/2026/12/a-charlie-brown-christmas-performed-live.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-17T09:00:30.000Z",
+   "fetched": "2026-12-17T12:57:37.179Z",
+   "category": "Music & Film",
+   "tags": [],
+   "excerpt": "Each year, between late November and early December, a wave of Christmas music rolls inexorably over much of the world. This large-scale cultural phenomenon is not to everyone’s taste, and even those who most look forward to the holidays have a seasonal song…",
+   "image": "https://i.ytimg.com/vi/p3m3mcGnq3A/maxresdefault.jpg",
+   "words": 545,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "87c3b2fc692a",
+   "title": "How to Hold Yourself",
+   "link": "https://www.themarginalian.org/2026/12/16/wood/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-17T00:00:47.000Z",
+   "fetched": "2026-12-17T12:57:33.014Z",
+   "category": "Art & Design",
+   "tags": [],
+   "excerpt": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/02/arthurrackham_grimm27.jpg?w=680&amp;ssl=1",
+   "words": 430,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "c8392080db64",
+   "title": "“Ghosts Tried to Murder Me”",
+   "link": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-16T22:00:00.000Z",
+   "fetched": "2026-12-17T12:57:38.578Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of sleep The post “Ghosts Tried to Murder Me” appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_1786450808.jpg?w=564",
+   "words": 2538,
+   "minutes": 11,
+   "fullText": true
+  },
+  {
+   "id": "11d44b755725",
+   "title": "The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way",
+   "link": "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-16T21:00:00.000Z",
+   "fetched": "2026-12-17T12:57:39.536Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Stars on stars on stars The post The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/gaia_header.jpeg?w=564",
+   "words": 430,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "7009cef97bf8",
+   "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
+   "link": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-16T20:26:01.000Z",
+   "fetched": "2026-12-17T12:57:33.483Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Living Well",
+    "Nature"
+   ],
+   "excerpt": "This essay is adapted from Traversal. “Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. “Always appear what you are, and…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/11/traversal_cover.jpg",
+   "words": 2728,
+   "minutes": 12,
+   "fullText": true
+  },
+  {
+   "id": "be0a2148b7fd",
+   "title": "Neanderthals Removed the Flesh From Their Dead—But Why?",
+   "link": "https://nautil.us/neanderthals-removed-the-flesh-from-their-dead-but-why-1287677/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-16T19:00:00.000Z",
+   "fetched": "2026-12-17T12:57:40.111Z",
+   "category": "Nature",
+   "tags": [
+    "History"
+   ],
+   "excerpt": "Was it cannibalism or culture? The post Neanderthals Removed the Flesh From Their Dead—But Why? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/b-LP-RH-cuts.png?w=564",
+   "words": 401,
+   "minutes": 2,
+   "fullText": true
+  },
   {
    "id": "856f5c57539c",
    "title": "Why Do These Lizards Choose Sunny Spots to Poop?",
@@ -79,6 +246,24 @@
    "excerpt": "The secret is in the seeds The post Why Do These Lizards Choose Sunny Spots to Poop? appeared first on Nautilus.",
    "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/lizard-pooping-1.png?w=564",
    "words": 318,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "9f96b7ff4014",
+   "title": "How Love (Finally) Comes to You",
+   "link": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-16T16:43:45.000Z",
+   "fetched": "2026-12-17T12:57:33.916Z",
+   "category": "Living Well",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/love_by_mariapopova.jpg?w=680&amp;ssl=1",
+   "words": 323,
    "minutes": 1,
    "fullText": true
   },
@@ -115,6 +300,25 @@
    "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/book_hero.jpg?w=564",
    "words": 1963,
    "minutes": 9,
+   "fullText": true
+  },
+  {
+   "id": "ea667a262fa5",
+   "title": "Top 10 Most Read Pieces from 2026\n",
+   "link": "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
+   "feed": "The Public Domain Review",
+   "author": "",
+   "published": "2026-12-16T11:29:00.000Z",
+   "fetched": "2026-12-17T12:57:37.868Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Art & Design",
+    "History"
+   ],
+   "excerpt": "From Renaissance dogs to magical study aids, a rundown of the ten most read of what we published this year.",
+   "image": "https://pdr-assets.b-cdn.net/blog/2025/top-10-2025.jpg",
+   "words": 465,
+   "minutes": 2,
    "fullText": true
   },
   {
@@ -8380,22 +8584,6 @@
    "excerpt": "The old vaudeville phrase “Will it play in Peoria?” has its roots in the late 19th century, specifically in Horatio Alger’s novel Five Hundred Dollars; Or Jacob Marlowe’s Secret. Like all of the books Alger wrote extolling the virtues of thrift, study…",
    "image": "https://i.ytimg.com/vi/XZGiVzIr8Qg/maxresdefault.jpg",
    "words": 767,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "70b7447008c0",
-   "title": "The Art of Being Alone: May Sarton’s Stunning 1938 Ode to Solitude",
-   "link": "https://www.themarginalian.org/2026/11/01/may-sarton-canticle-6-considerations/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-11-01T13:38:09.000Z",
-   "fetched": "2026-11-02T07:31:39.316Z",
-   "category": "Books & Writing",
-   "tags": [],
-   "excerpt": "\"There is no place more intimate than the spirit alone.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/11/innerlandscape_maysarton.jpg?fit=320%2C488&amp;ssl=1",
-   "words": 584,
    "minutes": 3,
    "fullText": true
   },
