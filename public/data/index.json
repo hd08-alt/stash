@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:57:41.220Z",
+ "generatedAt": "2026-12-18T12:38:54.799Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,19 +20,19 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "name": "Aeon",
    "site": "https://aeon.co",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Psyche",
    "site": "https://psyche.co",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Austin Kleon",
@@ -50,22 +50,213 @@
    "name": "The Public Domain Review",
    "site": "https://publicdomainreview.org",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 3
+   "added": 6
   },
   {
    "name": "Farnam Street",
    "site": "https://fs.blog",
    "ok": true,
-   "added": 1
+   "added": 0
   }
  ],
  "articles": [
+  {
+   "id": "0a67830453a0",
+   "title": "The happiest people in the world?",
+   "link": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
+   "feed": "Psyche",
+   "author": "Psyche Video",
+   "published": "2026-12-18T11:01:00.000Z",
+   "fetched": "2026-12-18T12:38:47.432Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top- Video by HowtownWatch on Psyche",
+   "image": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+   "words": 163,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "4f8f60651837",
+   "title": "Doulas at the threshold",
+   "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+   "feed": "Aeon",
+   "author": "Sunni Hart",
+   "published": "2026-12-18T11:00:00.000Z",
+   "fetched": "2026-12-18T12:38:46.432Z",
+   "category": "Society & Culture",
+   "tags": [
+    "Nature"
+   ],
+   "excerpt": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk- by Sunni HartRead on Aeon",
+   "image": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=jpeg",
+   "words": 5271,
+   "minutes": 23,
+   "fullText": true
+  },
+  {
+   "id": "a9887602d56f",
+   "title": "Notes on lucidity",
+   "link": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
+   "feed": "Psyche",
+   "author": "Lyndsey Garrett",
+   "published": "2026-12-18T11:00:00.000Z",
+   "fetched": "2026-12-18T12:38:48.031Z",
+   "category": "Nature",
+   "tags": [
+    "Mind & Psychology"
+   ],
+   "excerpt": "After learning to lucid dream, my consciousness stretched into sleep. Less was waiting when I awoke- by Lyndsey GarrettRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/345b01b7-de4c-4c4e-9538-e3cea1c25d49/sz-rafael-de-nadai-a-uyhn_zt9o-unsplash.jpg?top=0&left=0&cropWidth=2576&cropHeight=1449&width=1200&quality=75&format=jpeg",
+   "words": 1905,
+   "minutes": 8,
+   "fullText": true
+  },
+  {
+   "id": "bcb391e6effd",
+   "title": "How Stanley Kubrick Used Revolutionary Camera Technology to Make Barry Lyndon Look Like an Eighteenth-Century Painting",
+   "link": "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-18T09:00:35.000Z",
+   "fetched": "2026-12-18T12:38:49.236Z",
+   "category": "Art & Design",
+   "tags": [
+    "Music & Film",
+    "History"
+   ],
+   "excerpt": "Stanley Kubrick knew how to make a divisive film. Many of his works have been received differently not just from audience to audience, but also from era to era. In that regard, few stand out as much as Barry Lyndon, which, upon its release in 1975, received…",
+   "image": "https://i.ytimg.com/vi/f0b5Ebk_3y4/maxresdefault.jpg",
+   "words": 575,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "f8fb26ebc19c",
+   "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+   "link": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-17T23:28:05.000Z",
+   "fetched": "2026-12-18T12:38:45.530Z",
+   "category": "Books & Writing",
+   "tags": [
+    "Nature",
+    "Science"
+   ],
+   "excerpt": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
+   "words": 362,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "59d8bcb03940",
+   "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+   "link": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-17T23:00:00.000Z",
+   "fetched": "2026-12-18T12:38:50.831Z",
+   "category": "Music & Film",
+   "tags": [
+    "Creativity",
+    "Living Well"
+   ],
+   "excerpt": "Science refutes what Spinal Tap might suggest The post Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2557314189.jpg?w=564",
+   "words": 2117,
+   "minutes": 9,
+   "fullText": true
+  },
+  {
+   "id": "f472f18e954a",
+   "title": "Will GLP-1s Help Reduce Emissions?",
+   "link": "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-17T22:00:00.000Z",
+   "fetched": "2026-12-18T12:38:51.449Z",
+   "category": "Living Well",
+   "tags": [],
+   "excerpt": "A new study finds mixed results The post Will GLP-1s Help Reduce Emissions? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_4224291321.jpg?w=564",
+   "words": 514,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "c8543f15cec5",
+   "title": "Stone Tools Point to Stalled Human Migration Out of Africa",
+   "link": "https://nautil.us/stone-tools-point-to-stalled-human-migration-out-of-africa-1287708/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-17T20:00:00.000Z",
+   "fetched": "2026-12-18T12:38:52.053Z",
+   "category": "Nature",
+   "tags": [
+    "Science"
+   ],
+   "excerpt": "100,000 years ago an advantageous climate window proved to be too narrow The post Stone Tools Point to Stalled Human Migration Out of Africa appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/stone-tool.jpg?w=564",
+   "words": 437,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "09065493262e",
+   "title": "We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before",
+   "link": "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-17T19:00:00.000Z",
+   "fetched": "2026-12-18T12:38:52.671Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "From a time when stars were made differently The post We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/prinstine_galaxy_header.jpeg?w=564",
+   "words": 422,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "80dc8e9b17bf",
+   "title": "Meet the “Pit Bull of Raptors”",
+   "link": "https://nautil.us/meet-the-pit-bull-of-raptors-1287700/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-17T17:00:00.000Z",
+   "fetched": "2026-12-18T12:38:53.271Z",
+   "category": "Music & Film",
+   "tags": [],
+   "excerpt": "The robust predator stalked the swamps of Cretaceous Canada The post Meet the “Pit Bull of Raptors” appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Atrociraptor.jpg?w=564",
+   "words": 400,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "ba027fff2b42",
+   "title": "What Was the Star of Bethlehem?",
+   "link": "https://nautil.us/what-was-the-star-of-bethlehem-1287696/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-17T15:00:00.000Z",
+   "fetched": "2026-12-18T12:38:54.225Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "It’s proved to be a frustrating puzzle for astronomers for centuries The post What Was the Star of Bethlehem? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2366306283.jpg?w=564",
+   "words": 664,
+   "minutes": 3,
+   "fullText": true
+  },
   {
    "id": "1479eb2832e6",
    "title": "The search for dark matter",
@@ -8351,239 +8542,6 @@
    "excerpt": "\"Make your interests gradually wider and more impersonal, until bit by bit the walls of the ego recede, and your life becomes increasingly merged in the universal life.\"",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2018/07/portraitsfrommemory_russell.jpg?fit=320%2C520&amp;ssl=1",
    "words": 592,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "21a1ad1c9de7",
-   "title": "Love in the Time of Dinosaurs",
-   "link": "https://www.themarginalian.org/2026/11/02/mary-morland-buckland-megalosaurus/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-11-02T23:09:06.000Z",
-   "fetched": "2026-11-03T07:15:45.043Z",
-   "category": "Art & Design",
-   "tags": [],
-   "excerpt": "In 1824, studying a set of large fossil bones discovered in a quarry near Oxford two centuries earlier, the English theologian, geologist, and paleontologist William Buckland kept looking at the fragment of the lower jaw. Something didn’t add up. As he…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/11/marymorland_hyena.jpg?resize=680%2C529&amp;ssl=1",
-   "words": 806,
-   "minutes": 4,
-   "fullText": true
-  },
-  {
-   "id": "15372c7aee7d",
-   "title": "Bizarre Fruit-Eating “Hell Chicken” Suggests Dinosaurs Played a Role in Flowering Plant Evolution",
-   "link": "https://nautil.us/bizarre-fruit-eating-hell-chicken-suggests-dinosaurs-played-a-role-in-flowering-plant-evolution-1286301/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-11-02T23:00:00.000Z",
-   "fetched": "2026-11-03T07:15:51.409Z",
-   "category": "Nature",
-   "tags": [
-    "Science"
-   ],
-   "excerpt": "Its jaws were fruit-mashing machines The post Bizarre Fruit-Eating “Hell Chicken” Suggests Dinosaurs Played a Role in Flowering Plant Evolution appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/Paleoart-illustration.jpeg?w=564",
-   "words": 389,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "33bbc08e8be4",
-   "title": "A Collapsing Star Produced an Afterglow Brighter Than Its Galaxy",
-   "link": "https://nautil.us/a-collapsing-star-produced-an-afterglow-brighter-than-its-galaxy-1286280/",
-   "feed": "Nautilus",
-   "author": "David Nield",
-   "published": "2026-11-02T21:00:00.000Z",
-   "fetched": "2026-11-03T07:15:52.019Z",
-   "category": "Science",
-   "tags": [],
-   "excerpt": "“The explosion packed roughly a billion years of the sun’s energy output into a pencil-thin beam” The post A Collapsing Star Produced an Afterglow Brighter Than Its Galaxy appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/01-gamma-2.jpg?w=564",
-   "words": 425,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "4189ca9040b6",
-   "title": "Listen to the Earliest Known Recordings of a Nearly Dead American Language",
-   "link": "https://nautil.us/listen-to-the-earliest-known-recordings-of-a-nearly-dead-american-language-1286289/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-11-02T20:00:00.000Z",
-   "fetched": "2026-11-03T07:15:52.652Z",
-   "category": "Society & Culture",
-   "tags": [],
-   "excerpt": "These “lost” recordings of the Creole language offer unique insights that written transcripts can’t provide The post Listen to the Earliest Known Recordings of a Nearly Dead American Language appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/shutterstock_2813094061.jpg?w=564",
-   "words": 518,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "81da05cf3023",
-   "title": "A Cross-Species Same-Sex Love Story",
-   "link": "https://nautil.us/a-cross-species-same-sex-love-story-1286276/",
-   "feed": "Nautilus",
-   "author": "Kristen French",
-   "published": "2026-11-02T19:00:00.000Z",
-   "fetched": "2026-11-03T07:15:53.304Z",
-   "category": "Living Well",
-   "tags": [
-    "Science"
-   ],
-   "excerpt": "In Ethiopia, scientists documented repeated sex and bonding between a bull and a male donkey The post A Cross-Species Same-Sex Love Story appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/Achille-with-Patroclo-CREDIT-Andre-B.-da-Cruz-UNIPI.jpeg?w=564",
-   "words": 868,
-   "minutes": 4,
-   "fullText": true
-  },
-  {
-   "id": "e751a352f565",
-   "title": "Trial, Triumph, and the Art of the Possible: The Moving Story Behind Beethoven’s “Ode to Joy,” a Lifetime of Sorrow in the Making",
-   "link": "https://www.themarginalian.org/2026/11/02/beethoven-ode-to-joy/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-11-02T18:53:10.000Z",
-   "fetched": "2026-11-03T07:15:45.568Z",
-   "category": "Art & Design",
-   "tags": [
-    "Music & Film",
-    "Living Well"
-   ],
-   "excerpt": "A hymn of rage, a hymn of redemption, and a timeless love letter to the possible.",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/05/beethoven_mahler.jpg?resize=680%2C879&amp;ssl=1",
-   "words": 3544,
-   "minutes": 15,
-   "fullText": true
-  },
-  {
-   "id": "21c984516276",
-   "title": "Can Whales Sing with Their Mouths Full?",
-   "link": "https://nautil.us/can-whales-sing-with-their-mouths-full-1286270/",
-   "feed": "Nautilus",
-   "author": "Devin Reese",
-   "published": "2026-11-02T17:00:00.000Z",
-   "fetched": "2026-11-03T07:15:53.896Z",
-   "category": "Nature",
-   "tags": [],
-   "excerpt": "Their songs provide a new way to monitor their feeding behavior The post Can Whales Sing with Their Mouths Full? appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/whale-higher.jpg?w=564",
-   "words": 342,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "707fd31450ea",
-   "title": "Meds Are Often the Go-to for Dementia Patients. Is There a Better Way?",
-   "link": "https://nautil.us/meds-are-often-the-go-to-for-dementia-patients-is-there-a-better-way-1286263/",
-   "feed": "Nautilus",
-   "author": "Marla Broadfoot",
-   "published": "2026-11-02T15:00:00.000Z",
-   "fetched": "2026-11-03T07:15:54.796Z",
-   "category": "Mind & Psychology",
-   "tags": [],
-   "excerpt": "Federal statistics show nursing homes still overuse medications to quell the behavioral problems that come with cognitive decline. Experts advocate for alternatives The post Meds Are Often the Go-to for Dementia Patients. Is There a Better Way? appeared first…",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/AdobeStock_605346436.jpeg?w=564",
-   "words": 2638,
-   "minutes": 11,
-   "fullText": true
-  },
-  {
-   "id": "ac8bb4f3c852",
-   "title": "Is Sleeping in on the Weekends Bad for Your Heart?",
-   "link": "https://nautil.us/is-sleeping-in-on-the-weekends-bad-for-your-heart-1286260/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-11-02T13:00:00.000Z",
-   "fetched": "2026-11-03T07:15:55.384Z",
-   "category": "Miscellany",
-   "tags": [],
-   "excerpt": "A new study links sleep regularity to cardiovascular health The post Is Sleeping in on the Weekends Bad for Your Heart? appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/shutterstock_2532074937.jpg?w=564",
-   "words": 402,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "edaebdc4c0f8",
-   "title": "Jo Marchant: In search of now",
-   "link": "https://aeon.co/videos/always-with-us-yet-ever-elusive-on-the-knottiness-of-now",
-   "feed": "Aeon",
-   "author": "Aeon Video",
-   "published": "2026-11-02T11:01:00.000Z",
-   "fetched": "2026-11-03T07:15:46.640Z",
-   "category": "Miscellany",
-   "tags": [],
-   "excerpt": "What is ‘now’? Through physics via philosophy and psychology, discover the science and mystery of the present moment- by Aeon VideoWatch on Aeon",
-   "image": "https://images.aeonmedia.co/images/a37af664-ff12-479f-927e-47ae1ede2bf7/jo-marchant-in-search-of-now-landscape-1.jpg?width=1200&quality=75&format=jpeg",
-   "words": 28,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "8ce4d886a9cb",
-   "title": "The self-making world",
-   "link": "https://aeon.co/essays/the-self-making-world-of-jean-baptiste-lamarck",
-   "feed": "Aeon",
-   "author": "Jessica Riskin",
-   "published": "2026-11-02T11:00:00.000Z",
-   "fetched": "2026-11-03T07:15:47.346Z",
-   "category": "Nature",
-   "tags": [
-    "Science"
-   ],
-   "excerpt": "Long mocked and misunderstood, Lamarck’s radical idea that organisms shape themselves and their world is making a comeback- by Jessica RiskinRead on Aeon",
-   "image": "https://images.aeonmedia.co/images/e7ea39c8-e023-47fb-820f-7a6d68ed3928/essay-humpbacks.jpg?width=1200&quality=75&format=jpeg",
-   "words": 4635,
-   "minutes": 20,
-   "fullText": true
-  },
-  {
-   "id": "f7dc90acd15a",
-   "title": "How psychology’s classic studies misled us about the self",
-   "link": "https://psyche.co/ideas/its-time-to-ditch-the-empty-self-view-of-human-psychology",
-   "feed": "Psyche",
-   "author": "Jack W Klein & William B Swann",
-   "published": "2026-11-02T11:00:00.000Z",
-   "fetched": "2026-11-03T07:15:48.257Z",
-   "category": "Mind & Psychology",
-   "tags": [],
-   "excerpt": "Milgram, Zimbardo and recent priming studies suggested we’re highly malleable. They underestimated how stable we really are- by Jack W Klein & William B SwannRead on Psyche",
-   "image": "https://images.aeonmedia.co/images/1ec811de-68ae-4dea-8f17-0fc6058d6c09/sz-gettyimages-2280377751.jpg?top=134&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
-   "words": 1829,
-   "minutes": 8,
-   "fullText": true
-  },
-  {
-   "id": "5bff81992e66",
-   "title": "A Beginner’s Guide to Philosophy: From Logic to Epistemology to Metaphysics",
-   "link": "https://www.openculture.com/2026/11/a-beginners-guide-to-philosophy-from-logic-to-epistemology-to-metaphysics.html",
-   "feed": "Open Culture",
-   "author": "Colin Marshall",
-   "published": "2026-11-02T10:00:38.000Z",
-   "fetched": "2026-11-03T07:15:49.334Z",
-   "category": "Philosophy",
-   "tags": [],
-   "excerpt": "These are, perhaps, not the very best times for humanities majors. Seldom do we even hear the once-standard defense that, by pursuing a course of study in subjects of that kind, students “learn how to think.” Such a justification still points to real value…",
-   "image": "https://i.ytimg.com/vi/tiZ5tb8Idlg/maxresdefault.jpg",
-   "words": 520,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "f7e6f45c0158",
-   "title": "Watch David Bowie Take MTV to Task for Failing to Play Music Videos by Black Artists (1983)",
-   "link": "https://www.openculture.com/2026/11/watch-david-bowie-take-mtv-to-task-for-failing-to-play-music-videos-by-black-artists-1983.html",
-   "feed": "Open Culture",
-   "author": "OC",
-   "published": "2026-11-02T09:00:57.000Z",
-   "fetched": "2026-11-03T07:15:49.782Z",
-   "category": "Music & Film",
-   "tags": [],
-   "excerpt": "The old vaudeville phrase “Will it play in Peoria?” has its roots in the late 19th century, specifically in Horatio Alger’s novel Five Hundred Dollars; Or Jacob Marlowe’s Secret. Like all of the books Alger wrote extolling the virtues of thrift, study…",
-   "image": "https://i.ytimg.com/vi/XZGiVzIr8Qg/maxresdefault.jpg",
-   "words": 767,
    "minutes": 3,
    "fullText": true
   },
