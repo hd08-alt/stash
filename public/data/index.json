@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:38:54.799Z",
+ "generatedAt": "2026-12-19T11:58:37.455Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,19 +20,19 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Aeon",
    "site": "https://aeon.co",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Psyche",
    "site": "https://psyche.co",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Austin Kleon",
@@ -44,7 +44,7 @@
    "name": "Open Culture",
    "site": "https://www.openculture.com",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "The Public Domain Review",
@@ -66,6 +66,138 @@
   }
  ],
  "articles": [
+  {
+   "id": "f7b24904a68c",
+   "title": "This Instinct May Drive Humans’ Love for Trees",
+   "link": "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-18T22:30:00.000Z",
+   "fetched": "2026-12-19T11:58:33.803Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "But it could also derail nature conservation The post This Instinct May Drive Humans’ Love for Trees appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2661193659.jpg?w=564",
+   "words": 496,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "d0fc9c0891d2",
+   "title": "Scientists May Have Solved a 150-Year-Old Mystery About Thirst",
+   "link": "https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-18T21:30:00.000Z",
+   "fetched": "2026-12-19T11:58:34.422Z",
+   "category": "Science",
+   "tags": [
+    "Mind & Psychology"
+   ],
+   "excerpt": "We can quench our thirst fairly quickly, but why? The post Scientists May Have Solved a 150-Year-Old Mystery About Thirst appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2641402339.jpg?w=564",
+   "words": 445,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "49dfef9d0ac0",
+   "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+   "link": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-18T21:01:12.000Z",
+   "fetched": "2026-12-19T11:58:31.004Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup. Already a bridge figure between medicine…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/02/TadpoleGalaxy_TheMarginalian.jpg?resize=680%2C743&amp;ssl=1",
+   "words": 1017,
+   "minutes": 4,
+   "fullText": true
+  },
+  {
+   "id": "1243e919c33f",
+   "title": "Rare Ultraviolet Imagery Reveals a New Type of Lightning Behavior",
+   "link": "https://nautil.us/rare-ultraviolet-imagery-reveals-a-new-type-of-lightning-behavior-1287734/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-18T19:00:00.000Z",
+   "fetched": "2026-12-19T11:58:35.039Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "A bolt of lighting, very, very fragmented The post Rare Ultraviolet Imagery Reveals a New Type of Lightning Behavior appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/02-lightning.jpg?w=564",
+   "words": 416,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "f3f6dbea7595",
+   "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+   "link": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-18T17:27:28.000Z",
+   "fetched": "2026-12-19T11:58:31.456Z",
+   "category": "Books & Writing",
+   "tags": [
+    "Mind & Psychology"
+   ],
+   "excerpt": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending. It was ending when the asteroid erased the…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/inpraiseofidleness_essays_russell.jpg?fit=320%2C434&amp;ssl=1",
+   "words": 618,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "1d315369fa4e",
+   "title": "Costa Rica Is Buzzing with 79 New Fly Species",
+   "link": "https://nautil.us/costa-rica-is-buzzing-with-79-new-fly-species-1287726/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-18T17:00:00.000Z",
+   "fetched": "2026-12-19T11:58:35.642Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "They’re not your friendly neighborhood flies, though The post Costa Rica Is Buzzing with 79 New Fly Species appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/933524903_1792384799562589_2136368521194989813_n.jpg?w=564",
+   "words": 375,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "d85b7bafb4ac",
+   "title": "What’s the Importance of Panda Pee?",
+   "link": "https://nautil.us/whats-the-importance-of-panda-pee-1287731/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-18T15:00:00.000Z",
+   "fetched": "2026-12-19T11:58:36.265Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "It’s a window into their rare reproductive cycles The post What’s the Importance of Panda Pee? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2648525767.jpg?w=564",
+   "words": 377,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "9e69615a8d90",
+   "title": "Why Baseball Umpires Blow Calls",
+   "link": "https://nautil.us/why-baseball-umpires-blow-calls-1287721/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-18T13:00:00.000Z",
+   "fetched": "2026-12-19T11:58:36.945Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "They have beautifully flawed brains, just like us The post Why Baseball Umpires Blow Calls appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2747202333.jpg?w=564",
+   "words": 600,
+   "minutes": 3,
+   "fullText": true
+  },
   {
    "id": "0a67830453a0",
    "title": "The happiest people in the world?",
