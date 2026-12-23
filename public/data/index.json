@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:56:11.162Z",
+ "generatedAt": "2026-12-23T13:42:32.865Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,7 +20,7 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "name": "Aeon",
@@ -50,22 +50,212 @@
    "name": "The Public Domain Review",
    "site": "https://publicdomainreview.org",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 4
+   "added": 5
   },
   {
    "name": "Farnam Street",
    "site": "https://fs.blog",
    "ok": true,
-   "added": 1
+   "added": 0
   }
  ],
  "articles": [
+  {
+   "id": "176a05c4f35f",
+   "title": "The Best Images from the James Webb Space Telescope",
+   "link": "https://nautil.us/the-best-images-from-the-james-webb-space-telescope-1287840/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-23T13:00:00.000Z",
+   "fetched": "2026-12-23T13:42:29.877Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "On the fifth anniversary of its launch The post The Best Images from the James Webb Space Telescope appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/JWST_anniversary_header.jpeg?w=564",
+   "words": 736,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "7d9e6defe114",
+   "title": "Penny, here",
+   "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+   "feed": "Aeon",
+   "author": "Aeon Video",
+   "published": "2026-12-23T11:01:00.000Z",
+   "fetched": "2026-12-23T13:42:25.295Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano- by Aeon VideoWatch on Aeon",
+   "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=jpeg",
+   "words": 137,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "91e0e7a82c8c",
+   "title": "Understanding seasonal affective disorder",
+   "link": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+   "feed": "Psyche",
+   "author": "Psyche Video",
+   "published": "2026-12-23T11:01:00.000Z",
+   "fetched": "2026-12-23T13:42:26.338Z",
+   "category": "Mind & Psychology",
+   "tags": [
+    "Nature"
+   ],
+   "excerpt": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far- Video by TED-EdWatch on Psyche",
+   "image": "https://images.aeonmedia.co/images/ee3470f4-62b4-40fc-9d9a-ca07cd9afa44/understanding-seasonal-affective-disorder-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=jpeg",
+   "words": 353,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "6a4626ad8f9d",
+   "title": "The last heresy",
+   "link": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+   "feed": "Psyche",
+   "author": "Olivia Richter",
+   "published": "2026-12-23T11:00:00.000Z",
+   "fetched": "2026-12-23T13:42:26.955Z",
+   "category": "Mind & Psychology",
+   "tags": [
+    "Living Well",
+    "Nature"
+   ],
+   "excerpt": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem- by Olivia RichterRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/21821e53-da56-4870-afdf-eec9be899e53/main-winni-scale.jpg?top=129&left=0&cropWidth=2480&cropHeight=1395&width=1200&quality=75&format=jpeg",
+   "words": 1711,
+   "minutes": 7,
+   "fullText": true
+  },
+  {
+   "id": "b074968c7d06",
+   "title": "The Ancient School Where Aristotle Taught Alexander the Great Has Been Unearthed in Greece",
+   "link": "https://www.openculture.com/2026/12/the-ancient-school-where-aristotle-taught-alexander-the-great-has-been-unearthed-in-greece.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-23T09:00:52.000Z",
+   "fetched": "2026-12-23T13:42:28.105Z",
+   "category": "History",
+   "tags": [
+    "Philosophy"
+   ],
+   "excerpt": "Photograph via The Greek Ministry of Culture Alexander the Great slept with a dagger under his pillow. That’s understandable enough, but he also kept next to it a less obviously practical copy of Homer’s Iliad. As Plutarch reports, it wasn’t just any edition…",
+   "image": "https://cdn8.openculture.com/2026/12/22222749/mieza-mosaic-cleaning-top-1.jpg",
+   "words": 542,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "222e2a4d4b1f",
+   "title": "The Colorful Science Behind a Peacock’s Shimmer",
+   "link": "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-22T21:00:00.000Z",
+   "fetched": "2026-12-23T13:42:30.480Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Iridescence in bird feathers relies on perfect stacking The post The Colorful Science Behind a Peacock’s Shimmer appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2510820205.jpg?w=564",
+   "words": 371,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "79ab984baae9",
+   "title": "The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework",
+   "link": "https://nautil.us/the-milky-ways-last-galactic-collision-let-loose-a-stellar-firework-1287833/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-22T19:00:00.000Z",
+   "fetched": "2026-12-23T13:42:31.099Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "And we finally tracked it down The post The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/stellar_firework_header.jpeg?w=564",
+   "words": 400,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "d2a1657040e1",
+   "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+   "link": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-22T18:29:20.000Z",
+   "fetched": "2026-12-23T13:42:23.919Z",
+   "category": "Philosophy",
+   "tags": [
+    "Art & Design",
+    "Society & Culture"
+   ],
+   "excerpt": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having —…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/zen_arhery.jpg?fit=320%2C492&amp;ssl=1",
+   "words": 1150,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "483485356425",
+   "title": "Unlocking the Secrets of the Smallest Grains of Sand",
+   "link": "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-22T17:00:00.000Z",
+   "fetched": "2026-12-23T13:42:31.708Z",
+   "category": "Science",
+   "tags": [
+    "History"
+   ],
+   "excerpt": "You might not look at sand the same way again The post Unlocking the Secrets of the Smallest Grains of Sand appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Sand-Sandstone.jpg?w=564",
+   "words": 503,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "104ea4039170",
+   "title": "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair",
+   "link": "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-22T16:43:43.000Z",
+   "fetched": "2026-12-23T13:42:24.389Z",
+   "category": "Science",
+   "tags": [
+    "Art & Design"
+   ],
+   "excerpt": "Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and using that to explain, always painfully, the actions and motives of…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/ISS_TheMarginalian.jpg?resize=680%2C680&amp;ssl=1",
+   "words": 1099,
+   "minutes": 5,
+   "fullText": true
+  },
+  {
+   "id": "e4fbcaebeb46",
+   "title": "NASA Has Discovered Some Strange New Structures at the Edges of Our Solar System",
+   "link": "https://nautil.us/nasa-has-discovered-some-strange-new-structures-at-the-edges-of-our-solar-system-1287816/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-22T15:00:00.000Z",
+   "fetched": "2026-12-23T13:42:32.321Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "It’s the heliosphere’s world, we’re just living in it The post NASA Has Discovered Some Strange New Structures at the Edges of Our Solar System appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/heliosphere_header.jpg?w=564",
+   "words": 422,
+   "minutes": 2,
+   "fullText": true
+  },
   {
    "id": "404a1a38ed11",
    "title": "Measles Misinformation Through the Ages",
@@ -8044,139 +8234,6 @@
    "image": "https://i2.wp.com/www.themarginalian.org/wp-content/uploads/2018/10/figuring_jacket_final.jpg",
    "words": 1837,
    "minutes": 8,
-   "fullText": true
-  },
-  {
-   "id": "49e5fdad45ff",
-   "title": "How to Harness Your Existential Wanderlust",
-   "link": "https://www.themarginalian.org/2026/11/07/rockwell-kent-wilderness-wanderlust/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-11-08T00:35:13.000Z",
-   "fetched": "2026-11-08T13:19:42.908Z",
-   "category": "Philosophy",
-   "tags": [
-    "Art & Design",
-    "Nature"
-   ],
-   "excerpt": "\"Wander where you will over all the world, from every valley seeing forever new hills calling you to climb them, from every mountain top farther peaks enticing you... until you stand one day on the last peak on the border of the interminable sea, stopped by…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/02/rockwellkent_wilderness1936.jpg?fit=320%2C439&amp;ssl=1",
-   "words": 757,
-   "minutes": 3,
-   "fullText": true
-  },
-  {
-   "id": "b4d4f8963597",
-   "title": "Maybe any great state is unpredictable",
-   "link": "https://austinkleon.com/2026/11/07/maybe-any-great-state-is-unpredictable/",
-   "feed": "Austin Kleon",
-   "author": "Austin Kleon",
-   "published": "2026-11-07T21:44:05.000Z",
-   "fetched": "2026-11-08T13:19:44.945Z",
-   "category": "Society & Culture",
-   "tags": [],
-   "excerpt": "My Friday newsletter began: Molly Ivins called Texas “the laboratory for bad government,” and that’s been the case my entire adult life. I was a 17-year-old in Ohio during the 2000 election, and since I couldn’t vote, I went around waving a copy of Shrub: The…",
-   "image": "http://austinkleon.com/wp-content/uploads/2026/11/image-3.png",
-   "words": 251,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "ab814e03bc95",
-   "title": "Cognitive distortion pedals",
-   "link": "https://austinkleon.com/2026/11/07/cognitive-distortion-pedals/",
-   "feed": "Austin Kleon",
-   "author": "Austin Kleon",
-   "published": "2026-11-07T21:40:46.000Z",
-   "fetched": "2026-11-08T13:19:45.668Z",
-   "category": "Mind & Psychology",
-   "tags": [],
-   "excerpt": "I wrote about art, therapy, and cognitive distortion pedals.",
-   "image": "http://austinkleon.com/wp-content/uploads/2026/11/image-2.png",
-   "words": 23,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "b6bc000b7354",
-   "title": "Typewriter interview with Edward Steed",
-   "link": "https://austinkleon.com/2026/11/07/typewriter-interview-with-edward-steed/",
-   "feed": "Austin Kleon",
-   "author": "Austin Kleon",
-   "published": "2026-11-07T21:39:16.000Z",
-   "fetched": "2026-11-08T13:19:46.397Z",
-   "category": "Miscellany",
-   "tags": [],
-   "excerpt": "The latest typewriter interview is with cartoonist Edward Steed.",
-   "image": "http://austinkleon.com/wp-content/uploads/2026/11/image-1.png",
-   "words": 40,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "c7fbc3f78e15",
-   "title": "This is how we do it (a mixtape)",
-   "link": "https://austinkleon.com/2026/11/07/this-is-how-we-do-it-a-mixtape/",
-   "feed": "Austin Kleon",
-   "author": "Austin Kleon",
-   "published": "2026-11-07T21:34:08.000Z",
-   "fetched": "2026-11-08T13:19:46.834Z",
-   "category": "Music & Film",
-   "tags": [],
-   "excerpt": "A few summers ago, I started one of my mixtapes with a very specific, silly concept: a pair of elder millennial parents have a few drinks after dinner and start playing their kids the rap and hip-hop of their youth, but the songs get increasingly filthy and…",
-   "image": "http://austinkleon.com/wp-content/uploads/2026/11/how-we-do-it-1-600x600.jpg",
-   "words": 280,
-   "minutes": 1,
-   "fullText": true
-  },
-  {
-   "id": "e6340fb7adae",
-   "title": "Albert Camus on Stubbornness and Creativity",
-   "link": "https://www.themarginalian.org/2026/11/07/albert-camus-writing/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-11-07T17:20:31.000Z",
-   "fetched": "2026-11-08T13:19:43.368Z",
-   "category": "Books & Writing",
-   "tags": [],
-   "excerpt": "\"There is no greatness without a little stubbornness... Works of art are not born in flashes of inspiration but in a daily fidelity.\"",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2015/11/albertcamus_essays.jpg?fit=263%2C388&amp;ssl=1",
-   "words": 539,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "28854d64caee",
-   "title": "Earth’s Rocks Have a Missing Layer Spanning Up to a Billion Years",
-   "link": "https://nautil.us/earths-rocks-have-a-missing-layer-spanning-up-to-a-billion-years-1286417/",
-   "feed": "Nautilus",
-   "author": "Nicolas Flament",
-   "published": "2026-11-07T15:00:00.000Z",
-   "fetched": "2026-11-08T13:19:48.854Z",
-   "category": "Nature",
-   "tags": [
-    "History"
-   ],
-   "excerpt": "Now we finally know where it went The post Earth’s Rocks Have a Missing Layer Spanning Up to a Billion Years appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/AdobeStock_2220127622.jpeg?w=564",
-   "words": 892,
-   "minutes": 4,
-   "fullText": true
-  },
-  {
-   "id": "36ffe69c3e7c",
-   "title": "This Photo of the ISS Next to Jupiter Was Two Years in the Making",
-   "link": "https://nautil.us/this-photo-of-the-iss-next-to-jupiter-was-two-years-in-the-making-1286407/",
-   "feed": "Nautilus",
-   "author": "David Nield",
-   "published": "2026-11-07T13:00:00.000Z",
-   "fetched": "2026-11-08T13:19:49.517Z",
-   "category": "Art & Design",
-   "tags": [],
-   "excerpt": "Part of the art and science of astrophotography is figuring out when certain flying objects in the sky are going to line up for a photo opportunity. And few photographs demonstrate it better than AJ Smadi’s shot of the International Space Station (ISS)…",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/jupiter_ISS_header.jpeg?w=564",
-   "words": 380,
-   "minutes": 2,
    "fullText": true
   },
   {
