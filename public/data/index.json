@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:42:32.865Z",
+ "generatedAt": "2026-12-24T13:47:44.693Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,25 +20,25 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Aeon",
    "site": "https://aeon.co",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Psyche",
    "site": "https://psyche.co",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Austin Kleon",
    "site": "https://austinkleon.com",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Open Culture",
@@ -56,7 +56,7 @@
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 5
+   "added": 4
   },
   {
    "name": "Farnam Street",
@@ -66,6 +66,161 @@
   }
  ],
  "articles": [
+  {
+   "id": "1e843eda459a",
+   "title": "Gatorville",
+   "link": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+   "feed": "Aeon",
+   "author": "Aeon Video",
+   "published": "2026-12-24T11:01:00.000Z",
+   "fetched": "2026-12-24T13:47:37.179Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert- by Aeon VideoWatch on Aeon",
+   "image": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=jpeg",
+   "words": 140,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "81a136b027bc",
+   "title": "What is a non-foolish risk?",
+   "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+   "feed": "Aeon",
+   "author": "Duncan Pritchard",
+   "published": "2026-12-24T11:00:00.000Z",
+   "fetched": "2026-12-24T13:47:37.745Z",
+   "category": "Nature",
+   "tags": [
+    "Living Well",
+    "Mind & Psychology"
+   ],
+   "excerpt": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is- by Duncan PritchardRead on Aeon",
+   "image": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=jpeg",
+   "words": 3066,
+   "minutes": 13,
+   "fullText": true
+  },
+  {
+   "id": "19ac84a41dac",
+   "title": "What does it take to see the world with a skater’s eye?",
+   "link": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+   "feed": "Psyche",
+   "author": "Andrei A Buckareff & Brian Glenney",
+   "published": "2026-12-24T11:00:00.000Z",
+   "fetched": "2026-12-24T13:47:38.419Z",
+   "category": "Art & Design",
+   "tags": [
+    "Mind & Psychology",
+    "Nature"
+   ],
+   "excerpt": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk- by Andrei A Buckareff & Brian GlenneyRead on Psyche",
+   "image": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=jpeg",
+   "words": 1383,
+   "minutes": 6,
+   "fullText": true
+  },
+  {
+   "id": "269d8ca1c641",
+   "title": "How Charles Dickens Revived Christmas with A Christmas Carol (1843)",
+   "link": "https://www.openculture.com/2026/12/how-charles-dickens-revived-christmas-with-a-christmas-carol-1843.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-24T09:00:30.000Z",
+   "fetched": "2026-12-24T13:47:41.671Z",
+   "category": "History",
+   "tags": [
+    "Books & Writing"
+   ],
+   "excerpt": "There are those who insist that we shouldn’t wish each other a “merry Christmas,” and not necessarily because of the religious associations. According to certain interpretations of linguistic history, it seems, the word merry carries connotations of drunken…",
+   "image": "https://cdn8.openculture.com/2026/12/23223508/Screenshot-2026-12-23-at-10.47.03-PM.png",
+   "words": 597,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "2f20a7fbc5f4",
+   "title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
+   "link": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-24T02:11:18.000Z",
+   "fetched": "2026-12-24T13:47:36.475Z",
+   "category": "Living Well",
+   "tags": [],
+   "excerpt": "Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselves that tells us back to ourselves, and like every story, it can be true…",
+   "image": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
+   "words": 1419,
+   "minutes": 6,
+   "fullText": true
+  },
+  {
+   "id": "5aa496cfbdd5",
+   "title": "This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex",
+   "link": "https://nautil.us/this-massive-triceratops-could-have-held-its-own-against-the-fearsome-tyrannosaurus-rex-1287883/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-23T22:00:00.000Z",
+   "fetched": "2026-12-24T13:47:42.452Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "Meet Willard The post This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Screenshot-2026-12-23-at-3.06.05-PM.png?w=564",
+   "words": 620,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "f76aba271b37",
+   "title": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
+   "link": "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-23T21:00:00.000Z",
+   "fetched": "2026-12-24T13:47:43.019Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "It all comes down to nociception The post Can Monitoring Sweating Help Fine-Tune Anesthesia? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Skin-conductance-monitoring_photo-Margareta-G.-Kubista.jpg?w=564",
+   "words": 386,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "003002a0931c",
+   "title": "El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms",
+   "link": "https://nautil.us/el-nino-only-drove-part-of-2026s-extraordinary-heat-and-storms-1287864/",
+   "feed": "Nautilus",
+   "author": "Shuang-Ye Wu",
+   "published": "2026-12-23T17:00:00.000Z",
+   "fetched": "2026-12-24T13:47:43.648Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "Warming oceans expand, raising sea level and making storms all the more dangerous, as California saw in 2026 The post El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_4212413877.jpg?w=564",
+   "words": 978,
+   "minutes": 4,
+   "fullText": true
+  },
+  {
+   "id": "597eae3b79d8",
+   "title": "The Ancient Genetics of the Real-Life ‘Dune’ Sandworms",
+   "link": "https://nautil.us/the-ancient-genetics-of-the-real-life-dune-sandworms-1287837/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-23T15:00:00.000Z",
+   "fetched": "2026-12-24T13:47:44.206Z",
+   "category": "History",
+   "tags": [
+    "Nature",
+    "Science"
+   ],
+   "excerpt": "Their genomes harken back to the oldest animals on Earth The post The Ancient Genetics of the Real-Life ‘Dune’ Sandworms appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Priapulus-caudatus-LARGE.png?w=564",
+   "words": 309,
+   "minutes": 1,
+   "fullText": true
+  },
   {
    "id": "176a05c4f35f",
    "title": "The Best Images from the James Webb Space Telescope",
@@ -8234,6 +8389,54 @@
    "image": "https://i2.wp.com/www.themarginalian.org/wp-content/uploads/2018/10/figuring_jacket_final.jpg",
    "words": 1837,
    "minutes": 8,
+   "fullText": true
+  },
+  {
+   "id": "b4d4f8963597",
+   "title": "Maybe any great state is unpredictable",
+   "link": "https://austinkleon.com/2026/11/07/maybe-any-great-state-is-unpredictable/",
+   "feed": "Austin Kleon",
+   "author": "Austin Kleon",
+   "published": "2026-11-07T21:44:05.000Z",
+   "fetched": "2026-12-24T13:47:39.448Z",
+   "category": "Society & Culture",
+   "tags": [],
+   "excerpt": "My Friday newsletter began: Molly Ivins called Texas “the laboratory for bad government,” and that’s been the case my entire adult life. I was a 17-year-old in Ohio during the 2000 election, and since I couldn’t vote, I went around waving a copy of Shrub: The…",
+   "image": "http://austinkleon.com/wp-content/uploads/2026/11/image-3.png",
+   "words": 251,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "ab814e03bc95",
+   "title": "Cognitive distortion pedals",
+   "link": "https://austinkleon.com/2026/11/07/cognitive-distortion-pedals/",
+   "feed": "Austin Kleon",
+   "author": "Austin Kleon",
+   "published": "2026-11-07T21:40:46.000Z",
+   "fetched": "2026-12-24T13:47:40.148Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "I wrote about art, therapy, and cognitive distortion pedals.",
+   "image": "http://austinkleon.com/wp-content/uploads/2026/11/image-2.png",
+   "words": 23,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "b6bc000b7354",
+   "title": "Typewriter interview with Edward Steed",
+   "link": "https://austinkleon.com/2026/11/07/typewriter-interview-with-edward-steed/",
+   "feed": "Austin Kleon",
+   "author": "Austin Kleon",
+   "published": "2026-11-07T21:39:16.000Z",
+   "fetched": "2026-12-24T13:47:40.828Z",
+   "category": "Miscellany",
+   "tags": [],
+   "excerpt": "The latest typewriter interview is with cartoonist Edward Steed.",
+   "image": "http://austinkleon.com/wp-content/uploads/2026/11/image-1.png",
+   "words": 40,
+   "minutes": 1,
    "fullText": true
   },
   {
