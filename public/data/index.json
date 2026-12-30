@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:57:43.277Z",
+ "generatedAt": "2026-12-30T14:14:56.292Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,7 +20,7 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Aeon",
@@ -38,7 +38,7 @@
    "name": "Austin Kleon",
    "site": "https://austinkleon.com",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Open Culture",
@@ -50,13 +50,13 @@
    "name": "The Public Domain Review",
    "site": "https://publicdomainreview.org",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Nautilus",
    "site": "https://nautil.us",
    "ok": true,
-   "added": 6
+   "added": 3
   },
   {
    "name": "Farnam Street",
@@ -66,6 +66,78 @@
   }
  ],
  "articles": [
+  {
+   "id": "9c414a39d04a",
+   "title": "How Scientists Turned a Fish into a Laser",
+   "link": "https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-30T13:00:00.000Z",
+   "fetched": "2026-12-30T14:14:54.457Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "Surprisingly, it doesn’t take much The post How Scientists Turned a Fish into a Laser appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Neonsalmler_Paracheirodon_innesi.jpg?w=564",
+   "words": 467,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "3ba304b91e08",
+   "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+   "link": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-30T09:00:22.000Z",
+   "fetched": "2026-12-30T14:14:53.289Z",
+   "category": "Music & Film",
+   "tags": [
+    "Books & Writing",
+    "History"
+   ],
+   "excerpt": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in…",
+   "image": "https://cdn8.openculture.com/2026/12/29225644/Public-Domain-Day-2027-Montage-CC-BY-4-FINAL.png",
+   "words": 767,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "9961659c712e",
+   "title": "A Tiny Gender-Bending Worm Proves Even Stranger Than Expected",
+   "link": "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069/",
+   "feed": "Nautilus",
+   "author": "Devin Reese",
+   "published": "2026-12-29T19:00:00.000Z",
+   "fetched": "2026-12-30T14:14:55.037Z",
+   "category": "Science",
+   "tags": [
+    "Society & Culture"
+   ],
+   "excerpt": "As embryos develop, this nematode throws out most of its DNA The post A Tiny Gender-Bending Worm Proves Even Stranger Than Expected appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/whole_adult_merged.jpg?w=564",
+   "words": 430,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "57fad3c1a4ec",
+   "title": "An Anthropologist on a New Way to Slow Down and Change How We Live",
+   "link": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-29T16:00:00.000Z",
+   "fetched": "2026-12-30T14:14:55.779Z",
+   "category": "Technology",
+   "tags": [
+    "Books & Writing",
+    "Mind & Psychology"
+   ],
+   "excerpt": "A conversation with author Vincent Ialenti about deep time and the future of humanity The post An Anthropologist on a New Way to Slow Down and Change How We Live appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2782194987.jpg?w=564",
+   "words": 3908,
+   "minutes": 17,
+   "fullText": true
+  },
   {
    "id": "0057c869e00f",
    "title": "Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment",
@@ -95,6 +167,25 @@
    "excerpt": "Here in the twenty-first century, only one of the seven wonders of the ancient world still stands: the Great Pyramid of Giza. Ironically, it’s by far the oldest of the group, to the extent that it would have been regarded as ancient even by the ancients…",
    "image": "https://i.ytimg.com/vi/F0e4fHK_ka0/maxresdefault.jpg",
    "words": 519,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "831b3b00f13d",
+   "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
+   "link": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-29T01:19:33.000Z",
+   "fetched": "2026-12-30T14:14:50.917Z",
+   "category": "Nature",
+   "tags": [
+    "Mind & Psychology",
+    "Books & Writing"
+   ],
+   "excerpt": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined. In the annual hindsight ritual…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/poppies_love.jpg",
+   "words": 457,
    "minutes": 2,
    "fullText": true
   },
@@ -181,6 +272,41 @@
    "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2758335761.jpg?w=564",
    "words": 1342,
    "minutes": 6,
+   "fullText": true
+  },
+  {
+   "id": "430154c4d37c",
+   "title": "Ursula K. Le Guin on the Meaning of Life",
+   "link": "https://www.themarginalian.org/2026/12/28/le-guin-life/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-28T18:17:50.000Z",
+   "fetched": "2026-12-30T14:14:51.362Z",
+   "category": "Books & Writing",
+   "tags": [
+    "Philosophy",
+    "Living Well"
+   ],
+   "excerpt": "We are the survivors of immense and minute events — violent cosmic collisions and subtle genetic mutations, the deaths of innumerable suns and the births of innumerable cells, the splitting of continents and the splitting of atoms. Out of it all, we emerged…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/06/leguin_languageofthenight.jpg?fit=320%2C487&amp;ssl=1",
+   "words": 628,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "11a3d8e4f1f0",
+   "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World",
+   "link": "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/",
+   "feed": "The Marginalian",
+   "author": "Maria Popova",
+   "published": "2026-12-28T16:05:17.000Z",
+   "fetched": "2026-12-30T14:14:51.810Z",
+   "category": "Books & Writing",
+   "tags": [],
+   "excerpt": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality. But objective reality — all those things like gravity and light and the fossil of the Archaeopteryx…",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/03/woolf_commonreader.jpg?fit=320%2C488&amp;ssl=1",
+   "words": 617,
+   "minutes": 3,
    "fullText": true
   },
   {
@@ -7360,22 +7486,6 @@
    "fullText": true
   },
   {
-   "id": "ce6032a31cbf",
-   "title": "How Wealth Inequality Emerged in This Prehistoric Culture",
-   "link": "https://nautil.us/how-wealth-inequality-emerged-in-this-prehistoric-culture-1286642/",
-   "feed": "Nautilus",
-   "author": "Jake Currie",
-   "published": "2026-11-15T13:00:00.000Z",
-   "fetched": "2026-11-15T13:53:45.864Z",
-   "category": "Society & Culture",
-   "tags": [],
-   "excerpt": "The graves tell a story of growing inequality The post How Wealth Inequality Emerged in This Prehistoric Culture appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/Chachovice_41.jpg?w=564",
-   "words": 491,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
    "id": "ce68d189ad5b",
    "title": "The Four Buddhist Mantras for Turning Fear into Love",
    "link": "https://www.themarginalian.org/2026/11/14/thich-nhat-hanh-fear-love/",
@@ -7392,41 +7502,6 @@
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2020/12/fear_thichnhathanh.jpg?fit=320%2C483&amp;ssl=1",
    "words": 1705,
    "minutes": 7,
-   "fullText": true
-  },
-  {
-   "id": "838734523e32",
-   "title": "Giant, Fruit-Eating Bats Are Shrinking",
-   "link": "https://nautil.us/giant-fruit-eating-bats-are-shrinking-1286637/",
-   "feed": "Nautilus",
-   "author": "Devin Reese",
-   "published": "2026-11-14T15:00:00.000Z",
-   "fetched": "2026-11-15T13:53:46.717Z",
-   "category": "Nature",
-   "tags": [],
-   "excerpt": "Leaving Madagascar with smaller pollinators The post Giant, Fruit-Eating Bats Are Shrinking appeared first on Nautilus.",
-   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/bats2.jpg?w=564",
-   "words": 406,
-   "minutes": 2,
-   "fullText": true
-  },
-  {
-   "id": "6c6d26686bb3",
-   "title": "Embrace Your Obsessions: Susan Orlean on the Antidote to the Meaninglessness of Life",
-   "link": "https://www.themarginalian.org/2026/11/14/susan-orlean-orchid-thief/",
-   "feed": "The Marginalian",
-   "author": "Maria Popova",
-   "published": "2026-11-14T14:31:26.000Z",
-   "fetched": "2026-11-15T13:53:43.323Z",
-   "category": "Living Well",
-   "tags": [
-    "Books & Writing",
-    "Mind & Psychology"
-   ],
-   "excerpt": "Every great book, whatever its subject or genre or style, is about one thing only: the eternal question of what gives meaning to our tiny, transient lives. And every answer given, however faintly whispered, points to one thing only: the quality of attention…",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/11/orhidthief.jpg?fit=320%2C466&amp;ssl=1",
-   "words": 886,
-   "minutes": 4,
    "fullText": true
   },
   {
