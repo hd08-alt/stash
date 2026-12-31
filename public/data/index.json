@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:14:56.292Z",
+ "generatedAt": "2026-12-31T14:27:53.318Z",
  "categories": [
   "Philosophy",
   "Science",
@@ -20,7 +20,7 @@
    "name": "The Marginalian",
    "site": "https://www.themarginalian.org",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Aeon",
@@ -62,10 +62,92 @@
    "name": "Farnam Street",
    "site": "https://fs.blog",
    "ok": true,
-   "added": 0
+   "added": 1
   }
  ],
  "articles": [
+  {
+   "id": "487cb43bf027",
+   "title": "Male Birds With Cheating Mates Spy on Their Neighbors More",
+   "link": "https://nautil.us/male-birds-with-cheating-mates-spy-on-their-neighbors-more-1288085/",
+   "feed": "Nautilus",
+   "author": "Jake Currie",
+   "published": "2026-12-31T13:00:00.000Z",
+   "fetched": "2026-12-31T14:27:50.889Z",
+   "category": "Nature",
+   "tags": [],
+   "excerpt": "Birds like to scope out the neighborhood too The post Male Birds With Cheating Mates Spy on Their Neighbors More appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/D8G7D2390.jpg?w=564",
+   "words": 505,
+   "minutes": 2,
+   "fullText": true
+  },
+  {
+   "id": "106313ecda36",
+   "title": "Joe Hudson: How to Quiet Your Inner Critic Without Losing Your Edge",
+   "link": "https://fs.blog/knowledge-project-podcast/joe-hudson/",
+   "feed": "Farnam Street",
+   "author": "Craig",
+   "published": "2026-12-31T10:55:00.000Z",
+   "fetched": "2026-12-31T14:27:52.912Z",
+   "category": "Mind & Psychology",
+   "tags": [],
+   "excerpt": "Most high performers believe that if they stop beating themselves up, they will lose their edge. Executive coach Joe Hudson, who has worked with Sam Altman and top leaders at Apple and Google, sees the opposite: self-abuse is usually the exact behavior that…",
+   "image": "https://fs.blog/wp-content/uploads/2026/12/2026-Joe-Hudson-Thumb-scaled.png",
+   "words": 325,
+   "minutes": 1,
+   "fullText": true
+  },
+  {
+   "id": "8ab5119f1d1d",
+   "title": "Watch the World’s Most Popular New Year’s Eve Movie: The Soviet Rom-Com The Irony of Fate (1976)",
+   "link": "https://www.openculture.com/2026/12/watch-the-worlds-most-popular-new-years-eve-movie.html",
+   "feed": "Open Culture",
+   "author": "Colin Marshall",
+   "published": "2026-12-31T09:20:29.000Z",
+   "fetched": "2026-12-31T14:27:49.130Z",
+   "category": "Music & Film",
+   "tags": [],
+   "excerpt": "Four old school buddies reunite at a bathhouse and have a drink or ten in celebration of New Year’s Eve. Since one of them has to catch a plane back home, they decide to go to the airport together. Two of them pass out there, and one of the fallen was booked…",
+   "image": "https://i.ytimg.com/vi/ms5Ga6kNvHM/maxresdefault.jpg",
+   "words": 701,
+   "minutes": 3,
+   "fullText": true
+  },
+  {
+   "id": "7e6521433ad3",
+   "title": "Are Humans Getting More Intelligent—or Less?",
+   "link": "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093/",
+   "feed": "Nautilus",
+   "author": "Kristen French",
+   "published": "2026-12-30T17:00:00.000Z",
+   "fetched": "2026-12-31T14:27:51.531Z",
+   "category": "Mind & Psychology",
+   "tags": [
+    "Technology"
+   ],
+   "excerpt": "The answer to this question is more complicated than it might seem at first The post Are Humans Getting More Intelligent—or Less? appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2731908053.jpg?w=564",
+   "words": 1814,
+   "minutes": 8,
+   "fullText": true
+  },
+  {
+   "id": "501ff2ed513e",
+   "title": "Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought",
+   "link": "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088/",
+   "feed": "Nautilus",
+   "author": "David Nield",
+   "published": "2026-12-30T15:00:00.000Z",
+   "fetched": "2026-12-31T14:27:52.174Z",
+   "category": "Science",
+   "tags": [],
+   "excerpt": "A boost for regenerative medicine research The post Mammals May Have More Blueprints for Limb Regeneration Than Previously Thought appeared first on Nautilus.",
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/limb_regeneration_header.jpeg?w=564",
+   "words": 393,
+   "minutes": 2,
+   "fullText": true
+  },
   {
    "id": "9c414a39d04a",
    "title": "How Scientists Turned a Fish into a Laser",
